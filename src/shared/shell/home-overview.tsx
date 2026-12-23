@@ -1,5 +1,6 @@
 "use client";
 
+import { withBase } from "@shared/static/base-path";
 import Link from "next/link";
 import { useContext, useMemo, useState } from "react";
 import { Button, Dropdown, DropdownItem, DropdownList } from "@patternfly/react-core";
@@ -431,7 +432,7 @@ function Events({ ws, now, since }: { ws: string; now: number; since: number }) 
   const unread = (n: (typeof all)[number]) => Date.parse(n.at) > since;
   const { shown, more } = fit(all, "m");
   const count = all.filter(unread).length;
-  const openBell = () => { window.location.href = `${wsHref(ws, "inbox")}?tab=activity`; };
+  const openBell = () => { window.location.href = withBase(`${wsHref(ws, "inbox")}?tab=activity`); };
   return (
     <Widget w={2} h="m" title="Events" subtitle={count ? `${num(count)} new since your last visit` : "Latest notifications"}
       link={{ label: "View all", href: `${wsHref(ws, "inbox")}?tab=activity` }} footer={more ? { label: `${num(more)} more events`, onClick: openBell } : undefined}>

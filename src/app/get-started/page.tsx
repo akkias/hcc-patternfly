@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { ClientRedirect } from "@shared/static/ClientRedirect";
 
 export default function Page() {
-  redirect("/production/get-started");
+  return <ClientRedirect to="/production/get-started" />;
 }

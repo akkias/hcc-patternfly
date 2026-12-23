@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "build:pages": "node scripts/build-pages.mjs"
   },
   "dependencies": {
     "@central-icons-react/round-outlined-radius-2-stroke-1.5": "^1.2.92",

@@ -34,3 +34,9 @@ Next.js 16 (App Router), React 19, PatternFly 6, Tailwind CSS 4, iconoir icons, 
 - `src/shared/shell`: the console shell (sidebar, masthead, PatternFly page layouts, Ask panel, notifications, settings).
 - `src/shared/pf`: PatternFly overrides, layout styles and the project's own tokens.
 - `src/v/a`: pages, features and the sample data (`data/seed`, with worst-case data in `data/fixtures` for development only).
+
+## GitHub Pages
+
+`npm run build:pages` builds a static copy of the site into `out/`, served under `/hcc-patternfly`. Pass another base path to the script (`node scripts/build-pages.mjs /my-path`) for a different repository name. Publish `out/` to the `gh-pages` branch.
+
+Workspace and service pages are prerendered. Record pages (a single cluster, system or CVE) load through `404.html`, which renders the requested page in the browser.

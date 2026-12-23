@@ -1,5 +1,6 @@
 "use client";
 
+import { stripBase } from "@shared/static/base-path";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import {
@@ -225,7 +226,7 @@ export function ShellWorkspaceSelector({ variant = "sidebar", onOpenChange }: { 
       manageHref={serviceHref(r.ws, "iam")}
       onNavigate={(href, spaceId) => {
 
-        if (spaceId) { router.push(inWorkspace(window.location.pathname, spaceId)); return; }
+        if (spaceId) { router.push(inWorkspace(stripBase(window.location.pathname), spaceId)); return; }
         router.push(href);
         toast({ title: "Workspaces are managed in Identity & Access Management" });
       }} />
