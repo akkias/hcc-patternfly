@@ -1,0 +1,1721 @@
+:root:root {
+  --pf-t--global--font--family--body: var(--font-rh-text), "RedHatText", "Noto Sans", ui-sans-serif, system-ui, sans-serif;
+  --pf-t--global--font--family--heading: var(--font-rh-display), "RedHatDisplay", var(--font-rh-text), "RedHatText", "Noto Sans", ui-sans-serif, system-ui, sans-serif;
+  --pf-t--global--font--family--mono: var(--font-rh-mono), "RedHatMono", ui-monospace, "Courier New", monospace;
+}
+:root:root { --pf-t--global--font--weight--body--default: 400; }
+:root:root[data-weight="300"] { --pf-t--global--font--weight--body--default: 300; }
+:root:root[data-weight="350"] { --pf-t--global--font--weight--body--default: 350; }
+:root:root[data-weight="400"] { --pf-t--global--font--weight--body--default: 400; }
+:root:root[data-weight="450"] { --pf-t--global--font--weight--body--default: 450; }
+:root:root[data-weight="500"] { --pf-t--global--font--weight--body--default: 500; }
+:root:root[data-weight="550"] { --pf-t--global--font--weight--body--default: 550; }
+:root:root[data-weight="600"] { --pf-t--global--font--weight--body--default: 600; }
+:root .pf-v6-c-button { --pf-v6-c-button--FontWeight: 500; }
+
+:root:root {
+  --pf-t--global--spacer--control--vertical--default: 0.375rem;
+  --pf-t--global--spacer--control--vertical--plain: 0.375rem;
+  --pf-t--global--spacer--control--vertical--compact: 0.25rem;
+  --pf-t--global--spacer--control--vertical--spacious: 0.5rem;
+}
+:root:root[data-density="compact"] {
+  --pf-t--global--spacer--control--vertical--default: 0.25rem;
+  --pf-t--global--spacer--control--vertical--plain: 0.25rem;
+  --pf-t--global--spacer--control--vertical--compact: 0.125rem;
+  --pf-t--global--spacer--control--vertical--spacious: 0.375rem;
+}
+
+:root:root {
+  --pf-t--global--spacer--action--horizontal--default: 0.875rem;
+  --pf-t--global--spacer--action--horizontal--compact: 0.75rem;
+  --pf-t--global--spacer--action--horizontal--spacious: 1.125rem;
+}
+
+:root .pf-v6-c-button.pf-m-secondary:not(.pf-m-danger) {
+  --pf-v6-c-button--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-button--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--hover);
+  --pf-v6-c-button--m-clicked--BackgroundColor: var(--pf-t--global--background--color--secondary--clicked);
+  --pf-v6-c-button--m-secondary--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-secondary--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-secondary--m-clicked--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-secondary__icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--m-secondary--hover__icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--m-secondary--BorderColor: transparent;
+  --pf-v6-c-button--m-secondary--hover--BorderColor: transparent;
+  --pf-v6-c-button--m-secondary--m-clicked--BorderColor: transparent;
+}
+:root .pf-v6-c-button.pf-m-tertiary {
+  --pf-v6-c-button--m-tertiary--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-tertiary--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-tertiary--m-clicked--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-tertiary__icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--m-tertiary--hover__icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--hover--BackgroundColor: var(--pf-t--global--background--color--primary--hover);
+}
+:root .pf-v6-c-button.pf-m-secondary.pf-m-danger {
+  --pf-v6-c-button--m-danger--BackgroundColor: color-mix(in oklab, var(--pf-t--global--color--status--danger--default) 10%, transparent);
+  --pf-v6-c-button--m-danger--hover--BackgroundColor: color-mix(in oklab, var(--pf-t--global--color--status--danger--default) 16%, transparent);
+  --pf-v6-c-button--m-danger--m-clicked--BackgroundColor: color-mix(in oklab, var(--pf-t--global--color--status--danger--default) 20%, transparent);
+  --pf-v6-c-button--m-secondary--BorderColor: transparent;
+  --pf-v6-c-button--m-secondary--hover--BorderColor: transparent;
+  --pf-v6-c-button--m-secondary--m-clicked--BorderColor: transparent;
+}
+:root .pf-v6-c-button:is(.pfk-ghost, .pf-m-link):not(.pf-m-inline, .pfk-icon) {
+  --pf-v6-c-button--m-plain--PaddingInlineStart: calc(var(--pf-t--global--spacer--action--horizontal--default) + 1px);
+  --pf-v6-c-button--m-plain--PaddingInlineEnd: calc(var(--pf-t--global--spacer--action--horizontal--default) + 1px);
+  --pf-v6-c-button--m-link--PaddingInlineStart: calc(var(--pf-t--global--spacer--action--horizontal--default) + 1px);
+  --pf-v6-c-button--m-link--PaddingInlineEnd: calc(var(--pf-t--global--spacer--action--horizontal--default) + 1px);
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--regular);
+}
+:root .pf-v6-c-button.pfk-ghost.pf-m-small:not(.pfk-icon) {
+  --pf-v6-c-button--m-plain--m-small--PaddingInlineStart: calc(var(--pf-t--global--spacer--action--horizontal--compact) + 1px);
+  --pf-v6-c-button--m-plain--m-small--PaddingInlineEnd: calc(var(--pf-t--global--spacer--action--horizontal--compact) + 1px);
+}
+
+:root .pf-v6-c-button.pfk-xs { --pf-v6-c-button--FontSize: var(--pf-t--global--font--size--xs); }
+
+:root .pf-v6-c-button.pfk-icon {
+  --pf-v6-c-button--PaddingInlineStart: 0;
+  --pf-v6-c-button--PaddingInlineEnd: 0;
+}
+
+:root .pf-v6-c-button:is([aria-pressed="true"], [data-state="on"]) {
+  --pf-v6-c-button--m-plain--BackgroundColor: var(--pf-t--global--background--color--action--plain--clicked);
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--regular);
+}
+
+:root .pf-v6-c-button {
+  --pf-v6-c-button--PaddingInlineStart: calc(var(--pf-t--global--spacer--action--horizontal--default) + 1px);
+  --pf-v6-c-button--PaddingInlineEnd: calc(var(--pf-t--global--spacer--action--horizontal--default) + 1px);
+  --pf-v6-c-button--m-small--PaddingInlineStart: calc(var(--pf-t--global--spacer--action--horizontal--compact) + 1px);
+  --pf-v6-c-button--m-small--PaddingInlineEnd: calc(var(--pf-t--global--spacer--action--horizontal--compact) + 1px);
+  --pf-v6-c-button--m-display-lg--PaddingInlineStart: calc(var(--pf-t--global--spacer--action--horizontal--spacious) + 1px);
+  --pf-v6-c-button--m-display-lg--PaddingInlineEnd: calc(var(--pf-t--global--spacer--action--horizontal--spacious) + 1px);
+  --pf-v6-c-button--m-display-lg--PaddingBlockStart: 0.625rem;
+  --pf-v6-c-button--m-display-lg--PaddingBlockEnd: 0.625rem;
+  --pf-v6-c-button--Gap: 0.375rem;
+}
+:root:where([data-density="compact"]) :where(#main) .pf-v6-c-button { --pf-v6-c-button--m-display-lg--PaddingBlockStart: var(--pf-t--global--spacer--sm); --pf-v6-c-button--m-display-lg--PaddingBlockEnd: var(--pf-t--global--spacer--sm); }
+:root .pf-v6-c-button.pf-m-small { --pf-v6-c-button--Gap: var(--pf-t--global--spacer--xs); }
+:root .pf-v6-c-button.pfk-xs { --pf-v6-c-button--LineHeight: 1.25rem; }
+:root .pf-v6-c-button.pf-m-tertiary { --pf-v6-c-button--BackgroundColor: var(--pf-t--global--background--color--primary--default); }
+
+:root.pf-v6-theme-dark .pf-v6-c-button.pf-m-tertiary { --pf-v6-c-button--BackgroundColor: transparent; --pf-v6-c-button--disabled--BackgroundColor: transparent; }
+:root.pf-v6-theme-dark .pf-v6-c-button.pf-m-link:not(.pf-m-inline) {
+  --pf-v6-c-button--m-link--Color: var(--pf-t--global--icon--color--brand--accent--default);
+  --pf-v6-c-button--m-link__icon--Color: var(--pf-t--global--icon--color--brand--accent--default);
+  --pf-v6-c-button--disabled--Color: var(--pf-t--global--icon--color--brand--accent--default);
+  --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--icon--color--brand--accent--default);
+}
+:root .pf-v6-c-button.pf-m-plain { --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--regular); }
+:root.pf-v6-theme-dark .pf-v6-c-button.pf-m-plain { --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--regular); }
+:root.pf-v6-theme-dark .pf-v6-c-button.pf-m-secondary.pf-m-danger {
+  --pf-v6-c-button--m-danger--BackgroundColor: color-mix(in oklab, var(--pf-t--global--text--color--status--danger--default) 20%, transparent);
+  --pf-v6-c-button--m-danger--hover--BackgroundColor: color-mix(in oklab, var(--pf-t--global--text--color--status--danger--default) 26%, transparent);
+}
+:root .pf-v6-c-button.pfk-icon {
+  --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-button--Gap: 0;
+}
+
+:root .pf-v6-c-button.pf-m-primary {
+  --pf-v6-c-button--m-primary--hover--BackgroundColor: color-mix(in oklab, var(--pf-t--global--color--brand--default) 80%, transparent);
+  --pf-v6-c-button--m-primary--m-clicked--BackgroundColor: color-mix(in oklab, var(--pf-t--global--color--brand--default) 80%, transparent);
+}
+:root .pf-v6-c-button.pf-m-secondary:not(.pf-m-danger) {
+  --pf-v6-c-button--hover--BackgroundColor: color-mix(in oklch, var(--pf-t--global--background--color--secondary--default), var(--pf-t--global--text--color--regular) 5%);
+}
+:root .pf-v6-c-button.pf-m-secondary.pf-m-danger { --pf-v6-c-button--m-danger--hover--BackgroundColor: color-mix(in oklab, var(--pf-t--global--color--status--danger--default) 20%, transparent); }
+:root .pf-v6-c-button.pf-m-link:not(.pf-m-inline) {
+  --pf-v6-c-button--m-link--hover--Color: var(--pf-v6-c-button--m-link--Color);
+  --pf-v6-c-button--hover--TextDecorationLine: underline;
+}
+:root .pf-v6-c-button:not(.pf-m-small, .pf-m-display-lg, .pf-m-inline) {
+  --pf-v6-c-button--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-button--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+}
+:root:where([data-density="compact"]) :where(#main) .pf-v6-c-button:not(.pf-m-small, .pf-m-display-lg, .pf-m-inline) { --pf-v6-c-button--PaddingBlockStart: 0.375rem; --pf-v6-c-button--PaddingBlockEnd: 0.375rem; }
+:root .pf-v6-c-button.pfk-md:not(.pf-m-small, .pf-m-display-lg, .pf-m-inline) {
+  --pf-v6-c-button--PaddingBlockStart: 0.375rem;
+  --pf-v6-c-button--PaddingBlockEnd: 0.375rem;
+}
+:root:where([data-density="compact"]) :where(#main) .pf-v6-c-button.pfk-md:not(.pf-m-small, .pf-m-display-lg, .pf-m-inline) { --pf-v6-c-button--PaddingBlockStart: var(--pf-t--global--spacer--xs); --pf-v6-c-button--PaddingBlockEnd: var(--pf-t--global--spacer--xs); }
+
+:root .pf-v6-c-button.pf-m-primary {
+  --pf-v6-c-button--disabled--BackgroundColor: var(--pf-t--global--color--brand--default);
+  --pf-v6-c-button--disabled--Color: var(--pf-t--global--text--color--on-brand--default);
+  --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--text--color--on-brand--default);
+}
+:root .pf-v6-c-button.pf-m-secondary:not(.pf-m-danger) {
+  --pf-v6-c-button--disabled--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-button--disabled--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--disabled--BorderColor: transparent;
+}
+:root .pf-v6-c-button.pf-m-tertiary {
+  --pf-v6-c-button--disabled--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-button--disabled--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--disabled--BorderColor: var(--pf-t--global--border--color--default);
+}
+:root .pf-v6-c-button.pf-m-secondary.pf-m-danger {
+  --pf-v6-c-button--disabled--BackgroundColor: var(--pf-v6-c-button--m-danger--BackgroundColor);
+  --pf-v6-c-button--disabled--Color: var(--pf-t--global--text--color--status--danger--default);
+  --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--text--color--status--danger--default);
+  --pf-v6-c-button--disabled--BorderColor: transparent;
+}
+:root .pf-v6-c-button:is(.pf-m-plain, .pf-m-link) {
+  --pf-v6-c-button--disabled--BackgroundColor: transparent;
+  --pf-v6-c-button--disabled--BorderColor: transparent;
+}
+:root .pf-v6-c-button.pf-m-plain { --pf-v6-c-button--disabled--Color: var(--pf-t--global--text--color--regular); --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--icon--color--regular); }
+:root .pf-v6-c-button.pf-m-link { --pf-v6-c-button--disabled--Color: var(--pf-t--global--text--color--link--default); --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--text--color--link--default); }
+
+:root .pf-v6-c-button.pfs-ask { --pf-v6-c-button--m-plain--Color: var(--pf-t--global--color--nonstatus--purple--default); }
+:root .pf-v6-c-toggle-group.pfk-seg {
+  --pf-v6-c-toggle-group__button--PaddingBlockStart: var(--pf-t--global--spacer--control--vertical--compact);
+  --pf-v6-c-toggle-group__button--PaddingBlockEnd: var(--pf-t--global--spacer--control--vertical--compact);
+  --pf-v6-c-toggle-group__button--PaddingInlineStart: var(--pf-t--global--spacer--action--horizontal--compact);
+  --pf-v6-c-toggle-group__button--PaddingInlineEnd: var(--pf-t--global--spacer--action--horizontal--compact);
+  --pf-v6-c-toggle-group--m-compact__button--PaddingBlockStart: var(--pf-t--global--spacer--control--vertical--compact);
+  --pf-v6-c-toggle-group--m-compact__button--PaddingBlockEnd: var(--pf-t--global--spacer--control--vertical--compact);
+  --pf-v6-c-toggle-group--m-compact__button--PaddingInlineStart: var(--pf-t--global--spacer--action--horizontal--compact);
+  --pf-v6-c-toggle-group--m-compact__button--PaddingInlineEnd: var(--pf-t--global--spacer--action--horizontal--compact);
+  --pf-v6-c-toggle-group__button--BackgroundColor: transparent;
+  --pf-v6-c-toggle-group__button--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-toggle-group__button--hover--BackgroundColor: transparent;
+  --pf-v6-c-toggle-group__button--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-toggle-group__button--before--BorderWidth: 0;
+  --pf-v6-c-toggle-group__button--hover--before--BorderColor: transparent;
+  --pf-v6-c-toggle-group__button--hover--after--BorderWidth: 0;
+  --pf-v6-c-toggle-group__button--m-selected--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-toggle-group__button--m-selected--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-toggle-group__button--m-selected--before--BorderWidth: 0;
+  --pf-v6-c-toggle-group__button--m-selected--after--BorderWidth: 0;
+  --pf-v6-c-toggle-group__button--disabled--BackgroundColor: transparent;
+  --pf-v6-c-toggle-group__button--disabled--Color: var(--pf-t--global--text--color--disabled);
+  --pf-v6-c-toggle-group__icon--hover--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-toggle-group__icon--m-selected--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-toggle-group__item--item--MarginInlineStart: 2px;
+  --pf-v6-c-toggle-group__item--first-child__button--BorderStartStartRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-toggle-group__item--first-child__button--BorderEndStartRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-toggle-group__item--last-child__button--BorderStartEndRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-toggle-group__item--last-child__button--BorderEndEndRadius: var(--pf-t--global--border--radius--pill);
+}
+
+:root .pf-v6-c-toggle-group.pfk-seg {
+  --pf-v6-c-toggle-group__button--PaddingBlockStart: 0.3125rem;
+  --pf-v6-c-toggle-group__button--PaddingBlockEnd: 0.3125rem;
+}
+:root .pf-v6-c-toggle-group.pfk-seg.pf-m-compact {
+  --pf-v6-c-toggle-group__button--PaddingBlockStart: 0.0625rem;
+  --pf-v6-c-toggle-group__button--PaddingBlockEnd: 0.0625rem;
+}
+:root .pf-v6-c-toggle-group.pfk-seg.pfk-seg-md {
+  --pf-v6-c-toggle-group__button--PaddingBlockStart: 0.1875rem;
+  --pf-v6-c-toggle-group__button--PaddingBlockEnd: 0.1875rem;
+}
+:root .pf-v6-c-toggle-group.pfk-seg.pfk-seg-lg {
+  --pf-v6-c-toggle-group__button--PaddingBlockStart: 0.4375rem;
+  --pf-v6-c-toggle-group__button--PaddingBlockEnd: 0.4375rem;
+}
+
+:root.pf-v6-theme-dark .pf-v6-c-toggle-group.pfk-seg {
+  --pf-v6-c-toggle-group__button--m-selected--BackgroundColor: var(--pf-t--color--gray--70);
+}
+:root .pf-v6-c-toggle-group.pfk-seg { --pf-v6-c-toggle-group__button--disabled--Color: var(--pf-t--global--text--color--subtle); }
+
+:root:not(.pf-v6-theme-dark) {
+  --pf-t--global--icon--color--status--warning--default: var(--pf-t--color--yellow--60);
+  --pf-t--global--icon--color--severity--moderate--default: var(--pf-t--color--yellow--50);
+}
+:root.pf-v6-theme-dark, .dark, [data-theme="dark"] {
+  --pf-t--global--background--color--primary--default: var(--pf-t--color--gray--95);
+  --pf-t--global--background--color--primary--hover: var(--pf-t--color--gray--90);
+  --pf-t--global--background--color--primary--clicked: var(--pf-t--color--gray--80);
+  --pf-t--global--background--color--secondary--default: var(--pf-t--color--gray--90);
+  --pf-t--global--background--color--secondary--hover: var(--pf-t--color--gray--80);
+  --pf-t--global--background--color--secondary--clicked: var(--pf-t--color--gray--80);
+  --pf-t--global--background--color--sticky--default: var(--pf-t--color--gray--95);
+  --pf-t--global--background--color--floating--default: var(--pf-t--color--gray--90);
+  --pf-t--global--background--color--floating--hover: var(--pf-t--color--gray--80);
+  --pf-t--global--background--color--floating--clicked: var(--pf-t--color--gray--80);
+  --pf-t--global--background--color--control--default: var(--pf-t--color--gray--90);
+  --pf-t--global--background--color--action--plain--hover: var(--pf-t--color--gray--90);
+  --pf-t--global--background--color--action--plain--clicked: var(--pf-t--color--gray--80);
+  --pf-t--global--background--color--tertiary--default: var(--pf-t--color--gray--80);
+  --pf-t--global--border--color--default: var(--pf-t--color--gray--70);
+  --pf-t--global--border--color--subtle: var(--pf-t--color--gray--70);
+  --pf-t--global--border--color--control--default: var(--pf-t--color--gray--50);
+  --pf-t--global--text--color--subtle: var(--pf-t--color--gray--40);
+}
+:root:root {
+  --pf-t--global--icon--color--severity--critical--default: var(--pf-t--color--red--50);
+  --pf-t--global--icon--color--severity--important--default: var(--pf-t--color--orange--50);
+  --pf-t--global--icon--color--severity--minor--default: var(--pf-t--color--gray--50);
+}
+:root:root:where(.pf-v6-theme-dark) { --pf-t--global--icon--color--severity--critical--default: var(--pf-t--color--red--40); --pf-t--global--icon--color--severity--important--default: var(--pf-t--color--orange--40); --pf-t--global--icon--color--severity--minor--default: var(--pf-t--color--gray--40); }
+:root .pf-v6-c-label.pfk-lbl {
+  --pf-v6-c-label--m-outline--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-label--m-outline--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-label--m-outline--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-label--m-compact--PaddingBlockStart: 0.1875rem;
+  --pf-v6-c-label--m-compact--PaddingBlockEnd: 0.1875rem;
+  --pf-v6-c-label__icon--FontSize: 0.875rem;
+  --pf-v6-c-label--m-compact--PaddingInlineStart: calc(var(--pf-t--global--spacer--sm) + 1px);
+  --pf-v6-c-label--m-compact--PaddingInlineEnd: calc(var(--pf-t--global--spacer--sm) + 1px);
+  --pf-v6-c-label--Gap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-label__content--Gap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-label__icon--Color: var(--pf-t--global--icon--color--subtle);
+}
+:root .pfk-lbl[data-tone="critical"] { --pf-v6-c-label__icon--Color: var(--pf-t--global--icon--color--severity--critical--default); }
+:root .pfk-lbl[data-tone="important"] { --pf-v6-c-label__icon--Color: var(--pf-t--global--icon--color--severity--important--default); }
+:root .pfk-lbl[data-tone="moderate"] { --pf-v6-c-label__icon--Color: var(--pf-t--color--yellow--40); }
+:root:where(.pf-v6-theme-dark) .pfk-lbl[data-tone="moderate"] { --pf-v6-c-label__icon--Color: var(--pf-t--color--yellow--30); }
+:root .pfk-lbl[data-tone="low"] { --pf-v6-c-label__icon--Color: var(--pf-t--global--icon--color--severity--minor--default); }
+:root .pfk-lbl[data-tone="warning"] { --pf-v6-c-label__icon--Color: var(--pf-t--global--icon--color--severity--moderate--default); }
+:root .pfk-lbl[data-tone="success"] { --pf-v6-c-label__icon--Color: var(--pf-t--global--icon--color--status--success--default); }
+:root .pfk-lbl[data-tone="info"] { --pf-v6-c-label__icon--Color: var(--pf-t--global--icon--color--status--info--default); }
+:root .pf-v6-c-label.pfk-lbl[data-kind="tag"] {
+
+  --pf-v6-c-label--m-outline--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-label--m-outline--BorderColor: transparent;
+  --pf-v6-c-label--m-outline--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-label--m-compact--PaddingInlineStart: calc(0.375rem + 1px);
+  --pf-v6-c-label--m-compact--PaddingInlineEnd: calc(0.375rem + 1px);
+}
+:root .pfk-lbl[data-tone="new"] {
+  --pf-v6-c-label--m-outline--BackgroundColor: var(--pf-t--global--color--brand--subtle--default);
+  --pf-v6-c-label--m-outline--BorderColor: var(--pf-t--global--border--color--brand--subtle--default);
+  --pf-v6-c-label--m-outline--Color: var(--pf-t--global--text--color--brand--default);
+}
+:root .pf-v6-c-badge.pfk-count {
+  --pf-v6-c-badge--m-read--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-badge--m-read--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-badge--m-read--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-badge--FontWeight: 500;
+}
+
+:root .pf-v6-c-alert.pfk-alert .pf-v6-c-button.pf-m-link.pf-m-inline {
+  --pf-v6-c-button--m-link--m-inline--FontWeight: 500;
+  --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--tiny);
+}
+
+:root .pf-v6-c-alert.pfk-alert .pf-v6-c-alert__action .pf-v6-c-button.pf-m-plain {
+  --pf-v6-c-button--m-plain--PaddingInlineStart: 0;
+  --pf-v6-c-button--m-plain--PaddingInlineEnd: 0;
+  --pf-v6-c-button--PaddingBlockStart: 0.4375rem;
+  --pf-v6-c-button--PaddingBlockEnd: 0.4375rem;
+  --pf-v6-c-button--MinWidth: 1.75rem;
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain__icon--Color: var(--pf-t--global--icon--color--subtle);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+}
+:root .pf-v6-c-alert.pfk-alert {
+  --pf-v6-c-alert--BorderWidth: var(--pf-t--global--border--width--box--default);
+  --pf-v6-c-alert--BorderRadius: var(--pf-t--global--border--radius--medium);
+  --pf-v6-c-alert--PaddingBlockStart: 0.75rem;
+  --pf-v6-c-alert--PaddingBlockEnd: 0.75rem;
+  --pf-v6-c-alert--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-alert--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-alert__title--FontWeight: 500;
+  --pf-v6-c-alert__title--max-lines: none;
+  --pf-v6-c-alert__icon--MarginBlockStart: 0.125rem;
+  --pf-v6-c-alert__icon--FontSize: var(--pf-t--global--icon--size--font--body--default);
+  --pf-v6-c-alert--m-info--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-success--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-warning--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-danger--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-custom--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-info__title--Color: var(--pf-t--global--text--color--status--info--default);
+  --pf-v6-c-alert--m-success__title--Color: var(--pf-t--global--text--color--status--success--default);
+  --pf-v6-c-alert--m-warning__title--Color: var(--pf-t--global--text--color--status--warning--default);
+  --pf-v6-c-alert--m-danger__title--Color: var(--pf-t--global--text--color--status--danger--default);
+  --pf-v6-c-alert--m-custom__title--Color: var(--pf-t--global--text--color--status--custom--default);
+}
+:root .pf-v6-c-alert.pfk-alert-bar {
+  --pf-v6-c-alert--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-alert--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-alert--PaddingInlineStart: 0.75rem;
+  --pf-v6-c-alert--PaddingInlineEnd: 0.75rem;
+  --pf-v6-c-alert--m-info__title--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-alert--m-success__title--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-alert--m-warning__title--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-alert--m-danger__title--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-alert--m-custom__title--Color: var(--pf-t--global--text--color--regular);
+}
+
+:root .pf-v6-c-alert.pfk-alert.pf-m-plain {
+  --pf-v6-c-alert--BorderWidth: 0;
+  --pf-v6-c-alert--PaddingBlockStart: 0;
+  --pf-v6-c-alert--PaddingBlockEnd: 0;
+  --pf-v6-c-alert--PaddingInlineStart: 0;
+  --pf-v6-c-alert--PaddingInlineEnd: 0;
+}
+
+:root .pfk-alert-bar .pfk-alert-bar-actions .pf-v6-c-button {
+  --pf-v6-c-button--PaddingInlineStart: 0;
+  --pf-v6-c-button--PaddingInlineEnd: 0;
+  --pf-v6-c-button--PaddingBlockStart: 0;
+  --pf-v6-c-button--PaddingBlockEnd: 0;
+}
+:root .pf-v6-c-empty-state.pfk-empty {
+  --pf-v6-c-empty-state--PaddingBlockStart: var(--pf-t--global--spacer--2xl);
+  --pf-v6-c-empty-state--PaddingBlockEnd: var(--pf-t--global--spacer--2xl);
+  --pf-v6-c-empty-state--PaddingInlineStart: var(--pf-t--global--spacer--2xl);
+  --pf-v6-c-empty-state--PaddingInlineEnd: var(--pf-t--global--spacer--2xl);
+  --pf-v6-c-empty-state__icon--FontSize: 1.25rem;
+  --pf-v6-c-empty-state__icon--MarginBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-empty-state__title-text--FontSize: var(--pf-t--global--font--size--heading--xs);
+  --pf-v6-c-empty-state__title-text--FontWeight: 500;
+  --pf-v6-c-empty-state__title-text--FontFamily: var(--pf-t--global--font--family--body);
+  --pf-v6-c-empty-state__body--MarginBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-empty-state--body--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-empty-state__footer--MarginBlockStart: var(--pf-t--global--spacer--md);
+}
+
+:root .pf-v6-c-card.pfc-card {
+  --pf-v6-c-card--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-card--first-child--PaddingBlockStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--child--PaddingInlineStart: 1.25rem;
+  --pf-v6-c-card--child--PaddingInlineEnd: 1.25rem;
+  --pf-v6-c-card--child--PaddingBlockEnd: 1.25rem;
+  --pf-v6-c-card__title--not--last-child--PaddingBlockEnd: 0.75rem;
+  --pf-v6-c-card__title-text--FontFamily: var(--pf-t--global--font--family--body);
+  --pf-v6-c-card__title-text--FontWeight: var(--pf-t--global--font--weight--body--bold);
+}
+:root .pf-v6-c-card.pfc-card .pfc-card-head:not(:last-child) { --pf-v6-c-card--child--PaddingBlockEnd: 0.75rem; }
+:root .pf-v6-c-card.pfc-card .pfc-flush {
+  --pf-v6-c-card--child--PaddingInlineStart: 0;
+  --pf-v6-c-card--child--PaddingInlineEnd: 0;
+  --pf-v6-c-card--child--PaddingBlockEnd: 0;
+}
+:root .pf-v6-c-card.pfc-card .pfc-card-foot {
+  --pf-v6-c-card--child--PaddingBlockEnd: 0.375rem;
+}
+:root .pf-v6-c-menu {
+  --pf-v6-c-menu--BorderRadius: var(--pf-t--global--border--radius--medium);
+  --pf-v6-c-menu--BoxShadow: var(--pf-t--global--box-shadow--md);
+  --pf-v6-c-menu--BorderWidth: 0;
+  --pf-v6-c-menu--BackgroundColor: var(--pf-t--global--background--color--floating--default);
+  --pf-v6-c-menu--PaddingBlockStart: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu--PaddingBlockEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu--PaddingInlineStart: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu--PaddingInlineEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu__list--PaddingBlockStart: 0;
+  --pf-v6-c-menu__list--PaddingBlockEnd: 0;
+  --pf-v6-c-menu__item--PaddingBlockStart: 0.375rem;
+  --pf-v6-c-menu__item--PaddingBlockEnd: 0.375rem;
+  --pf-v6-c-menu__item--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--BorderRadius: 0.75rem;
+  --pf-v6-c-menu__item--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-menu__item--LineHeight: 1.25rem;
+  --pf-v6-c-menu__list-item--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-menu__item-select-icon--Color: var(--pf-t--global--icon--color--brand--default);
+  --pf-v6-c-menu__item--m-selected__item-select-icon--Color: var(--pf-t--global--icon--color--brand--default);
+  --pf-v6-c-menu__item-description--FontSize: var(--pf-t--global--font--size--body--sm);
+  --pf-v6-c-menu__item--icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-menu__item-description--Color: var(--pf-t--global--text--color--subtle);
+
+  --pf-v6-c-menu--m-scrollable__footer--BoxShadow: none;
+  --pf-v6-c-menu--m-scrollable__footer--BorderWidth: var(--pf-t--global--border--width--divider--default);
+  --pf-v6-c-menu--m-scrollable__footer--BorderColor: var(--pf-t--global--border--color--subtle);
+}
+:root:where(.pf-v6-theme-dark) .pf-v6-c-menu { --pf-v6-c-menu__list-item--hover--BackgroundColor: rgb(255 255 255 / 0.08); }
+
+:root .pf-v6-c-alert:not(.pf-m-inline, .pf-m-plain) { --pf-v6-c-alert--BoxShadow: var(--pf-t--global--box-shadow--md); }
+:root .pf-v6-c-tooltip { --pf-v6-c-tooltip--BoxShadow: none; --pf-v6-c-tooltip__arrow--BoxShadow: none; }
+:root .pf-v6-c-menu.hcc-user-menu { --pf-v6-c-menu--Width: 18rem; }
+:root .pf-v6-c-menu.hcc-cc-menu {
+  --pf-v6-c-menu--BorderRadius: 0;
+  --pf-v6-c-menu--BoxShadow: none;
+  --pf-v6-c-menu--BorderWidth: 0;
+}
+:root .pf-v6-c-menu-toggle.hcc-scope {
+  --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-menu-toggle--expanded--BackgroundColor: var(--pf-t--global--background--color--secondary--hover);
+  --pf-v6-c-menu-toggle--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--hover);
+  --pf-v6-c-menu-toggle--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--hover--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--expanded--BorderWidth: 0;
+}
+:root .pf-v6-c-text-input-group.hcc-searchbar {
+  --pf-v6-c-text-input-group--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-text-input-group--BorderWidth: 0;
+  --pf-v6-c-text-input-group__text--BorderRadius--base: var(--pf-t--global--border--radius--pill);
+}
+:root .pf-v6-c-progress.hcc-cc-meter, :root .pf-v6-c-progress.pf-m-sm.hcc-cc-meter { --pf-v6-c-progress__bar--Height: 0.25rem; --pf-v6-c-progress--m-sm__bar--Height: 0.25rem; }
+:root .pf-v6-c-card.hcc-cc-band { --pf-v6-c-card--BorderRadius: var(--pf-t--global--border--radius--medium); }
+:root .pf-v6-c-card.hcc-cc-well { --pf-v6-c-card--BackgroundColor: var(--pf-t--global--background--color--secondary--default); --pf-v6-c-card--BorderColor: transparent; --pf-v6-c-card--BorderWidth: 0; --pf-v6-c-card--BorderRadius: var(--pf-t--global--border--radius--medium); }
+:root:where(.pf-v6-theme-dark) .pf-v6-c-card.hcc-cc-well { --pf-v6-c-card--BackgroundColor: rgb(255 255 255 / 0.06); }
+:root .pf-v6-c-modal-box.hcc-cc {
+  --pf-v6-c-modal-box--BorderRadius: var(--pf-t--global--border--radius--large);
+  --pf-v6-c-modal-box--m-align-top--spacer: 11vh;
+  --pf-v6-c-modal-box--m-lg--lg--MaxWidth: 62rem;
+  --pf-v6-c-modal-box__body--PaddingInlineStart: 0;
+  --pf-v6-c-modal-box__body--PaddingInlineEnd: 0;
+  --pf-v6-c-modal-box__body--PaddingBlockStart: 0;
+  --pf-v6-c-modal-box__body--last-child--PaddingBlockEnd: 0;
+}
+:root .hcc-cc .hcc-cc-input.pf-v6-c-text-input-group {
+  --pf-v6-c-text-input-group--BackgroundColor: transparent;
+  --pf-v6-c-text-input-group--BorderWidth: 0;
+  --pf-v6-c-text-input-group__FontSize: var(--pf-t--global--font--size--body--lg);
+}
+
+:root .pf-v6-c-nav.hcc-nav {
+  --pf-v6-c-nav__link--PaddingBlockStart: 0.375rem;
+  --pf-v6-c-nav__link--PaddingBlockEnd: 0.375rem;
+  --pf-v6-c-nav__link--BorderRadius: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-nav__link--m-current--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-nav__link--m-current--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-nav__link--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--hover);
+}
+:root .pf-v6-c-nav.hcc-sb-nav {
+  --pf-v6-c-nav__link--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-nav__link--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-nav__link--PaddingInlineStart: 0.625rem;
+  --pf-v6-c-nav__link--PaddingInlineEnd: 0.625rem;
+  --pf-v6-c-nav__link--BorderRadius: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-nav__link--BackgroundColor: transparent;
+  --pf-v6-c-nav__link--hover--BackgroundColor: var(--pf-t--global--background--color--primary--hover);
+  --pf-v6-c-nav__link--m-current--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-nav__link--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-nav__link--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-nav__link--m-current--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-nav__link-icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-nav__link--hover__link-icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-nav__link--m-current__link-icon--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-nav__list--RowGap: 0;
+  --pf-v6-c-nav--RowGap: var(--pf-t--global--spacer--md);
+
+  --pf-v6-c-nav__item--current--accent--ScaleY: 0;
+  --pf-v6-c-nav--PaddingBlockStart: 0;
+  --pf-v6-c-nav--PaddingBlockEnd: 0;
+  --pf-v6-c-nav__section--MarginBlockStart: 0;
+  --pf-v6-c-nav__section-title--FontSize: var(--pf-t--global--font--size--xs);
+  --pf-v6-c-nav__section-title--PaddingInlineStart: 0.625rem;
+  --pf-v6-c-nav__section-title--PaddingInlineEnd: 0.375rem;
+}
+:root .pf-v6-c-breadcrumb.hcc-crumbs {
+
+  --pf-v6-c-breadcrumb__link--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-breadcrumb__link--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-breadcrumb__link--TextDecorationLine: none;
+}
+:root .pf-v6-c-progress.hcc-tasks-bar {
+  --pf-v6-c-progress--m-sm__bar--Height: 0.25rem;
+  --pf-v6-c-progress__bar--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-progress__indicator--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-progress--GridGap: 0;
+}
+:root .pf-v6-c-progress.hcc-tasks-bar[data-stopped] { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--icon--color--subtle); }
+:root:root .hcc-ask-composer .pf-v6-c-form-control {
+
+  --pf-v6-c-form-control--before--BorderColor: transparent;
+  --pf-v6-c-form-control--after--BorderColor: transparent;
+  --pf-v6-c-form-control--hover--after--BorderColor: transparent;
+  --pf-v6-c-form-control--focus--after--BorderColor: transparent;
+  --pf-v6-c-form-control--BackgroundColor: transparent;
+  --pf-v6-c-form-control--PaddingInlineStart: 0;
+  --pf-v6-c-form-control--PaddingInlineEnd: 0;
+}
+:root .pf-v6-c-progress:is(.hcc-meter, .hcc-barlist-row) {
+  --pf-v6-c-progress--m-sm__bar--Height: 0.375rem;
+  --pf-v6-c-progress__bar--before--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-progress__bar--before--Opacity: 1;
+  --pf-v6-c-progress__bar--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-progress__indicator--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-progress__measure--FontSize: var(--pf-t--global--font--size--xs);
+  --pf-v6-c-progress--GridGap: var(--pf-t--global--spacer--sm);
+}
+:root .pf-v6-c-progress.hcc-meter { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--color--nonstatus--gray--300); }
+:root .pf-v6-c-progress.hcc-meter.pf-m-warning { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--color--status--warning--default); }
+:root .pf-v6-c-progress.hcc-barlist-row { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--color--nonstatus--gray--300); }
+:root:where(.dark) .pf-v6-c-progress.hcc-barlist-row { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--border--color--nonstatus--gray--default); }
+:root .pf-v6-c-progress.hcc-barlist-row[data-tone="critical"] { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--icon--color--severity--critical--default); }
+:root .pf-v6-c-progress.hcc-barlist-row[data-tone="important"] { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--icon--color--severity--important--default); }
+:root .pf-v6-c-progress.hcc-barlist-row[data-tone="moderate"] { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--color--yellow--40); }
+:root:where(.pf-v6-theme-dark) .pf-v6-c-progress.hcc-barlist-row[data-tone="moderate"] { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--color--yellow--30); }
+:root .pf-v6-c-progress.hcc-barlist-row[data-tone="brand"] { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--color--brand--default); }
+:root .pf-v6-c-progress.hcc-barlist-row[data-tone="strong"] { --pf-v6-c-progress__indicator--BackgroundColor: var(--pf-t--global--color--nonstatus--gray--300); }
+:root .pf-v6-c-data-list.hcc-metrics {
+  --pf-v6-c-data-list--BorderBlockStartWidth: 0;
+  --pf-v6-c-data-list__item-row--PaddingInlineStart: 1.25rem;
+  --pf-v6-c-data-list__item-row--PaddingInlineEnd: 1.25rem;
+  --pf-v6-c-data-list--m-compact__cell--PaddingBlockStart: 0;
+  --pf-v6-c-data-list--m-compact__cell--PaddingBlockEnd: 0;
+  --pf-v6-c-data-list--BackgroundColor: transparent;
+  --pf-v6-c-data-list__item--BackgroundColor: transparent;
+}
+:root .pf-v6-c-description-list.hcc-details {
+  --pf-v6-c-description-list--RowGap: 0;
+  --pf-v6-c-description-list--m-compact--RowGap: 0;
+  --pf-v6-c-description-list__term--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-description-list__term--FontWeight: var(--pf-t--global--font--weight--body--default);
+  --pf-v6-c-description-list__description--Color: var(--pf-t--global--text--color--subtle);
+}
+
+:root .pf-v6-c-table.pfk-kit-table {
+  --pf-v6-c-table--BackgroundColor: transparent;
+  --pf-v6-c-table--cell--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-table__tbody--cell--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-table__thead--cell--FontSize: var(--pf-t--global--font--size--body--sm);
+  --pf-v6-c-table__thead--cell--FontWeight: 500;
+  --pf-v6-c-table--m-compact__th--PaddingBlockStart: 0;
+  --pf-v6-c-table--m-compact__th--PaddingBlockEnd: 0;
+  --pf-v6-c-table--m-compact--cell--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-table--m-compact--cell--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-table--cell--PaddingInlineStart: 0.75rem;
+  --pf-v6-c-table--cell--PaddingInlineEnd: 0.75rem;
+  --pf-v6-c-table--cell--first-last-child--PaddingInline: 1.25rem;
+  --pf-v6-c-table__tr--BorderBlockEndColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-table__tr--m-clickable--hover--BackgroundColor: var(--pf-t--global--background--color--primary--hover);
+  --pf-v6-c-table__tr--m-selected--BackgroundColor: var(--pf-t--global--background--color--primary--clicked);
+}
+:root .pf-v6-c-table.pfk-kit-table .pf-v6-c-table__thead { --pf-v6-c-table--cell--Color: var(--pf-t--global--text--color--subtle); }
+:root .pf-v6-c-table.pfk-kit-table .pf-v6-c-table__tbody > .pf-v6-c-table__tr:last-child { --pf-v6-c-table__tr--BorderBlockEndWidth: 0; }
+:root .pf-v6-c-drawer.pfk-drawer {
+  --pf-v6-c-drawer__content--BackgroundColor: transparent;
+  --pf-v6-c-drawer__panel--BorderRadius: var(--pf-t--global--border--radius--medium);
+  --pf-v6-c-drawer__panel--BoxShadow: var(--pf-t--global--box-shadow--lg);
+  --pf-v6-c-drawer--m-expanded__panel--BoxShadow: var(--pf-t--global--box-shadow--lg);
+  --pf-v6-c-drawer--m-expanded--m-panel-left__panel--BoxShadow: var(--pf-t--global--box-shadow--lg);
+  --pf-v6-c-drawer--m-expanded--m-panel-bottom__panel--BoxShadow: var(--pf-t--global--box-shadow--lg);
+  --pf-v6-c-drawer__panel--BackgroundColor: var(--pf-t--global--background--color--floating--default);
+  --pf-v6-c-drawer__panel--PaddingBlockStart: 0;
+  --pf-v6-c-drawer__panel--PaddingBlockEnd: 0;
+
+  --pf-v6-c-drawer__head--PaddingBlockStart: 0.75rem;
+  --pf-v6-c-drawer__head--PaddingBlockEnd: 0.75rem;
+  --pf-v6-c-drawer__head--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-drawer__head--PaddingInlineEnd: 0.75rem;
+}
+:root .pfk-drawer .pfk-drawer-head .pf-v6-c-button.pf-m-plain {
+  --pf-v6-c-button--MinWidth: 1.75rem;
+  --pf-v6-c-button--PaddingBlockStart: 0.4375rem;
+  --pf-v6-c-button--PaddingBlockEnd: 0.4375rem;
+  --pf-v6-c-button--PaddingInlineStart: 0.375rem;
+  --pf-v6-c-button--PaddingInlineEnd: 0.375rem;
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+}
+:root .pfk-drawer .pfk-drawer-panel.pfk-drawer-sm { --pf-v6-c-drawer__panel--md--FlexBasis: 24rem; --pf-v6-c-drawer__panel--md--FlexBasis--min: 24rem; --pf-v6-c-drawer__panel--md--FlexBasis--max: 24rem; }
+:root .pfk-drawer .pfk-drawer-panel.pfk-drawer-md { --pf-v6-c-drawer__panel--md--FlexBasis: 28rem; --pf-v6-c-drawer__panel--md--FlexBasis--min: 28rem; --pf-v6-c-drawer__panel--md--FlexBasis--max: 28rem; }
+:root .pfk-drawer .pfk-drawer-panel.pfk-drawer-lg { --pf-v6-c-drawer__panel--md--FlexBasis: 36rem; --pf-v6-c-drawer__panel--md--FlexBasis--min: 36rem; --pf-v6-c-drawer__panel--md--FlexBasis--max: 36rem; }
+
+:root:root {
+  --pf-t--global--font--line-height--body: calc(2em - 0.5rem);
+  --pf-t--global--font--line-height--heading: round(nearest, 1.3em, 0.25rem);
+  --pf-t--global--font--weight--heading--default: 500;
+  --pf-t--global--font--weight--heading--bold: var(--pf-t--global--font--weight--body--bold);
+  --pf-t--global--font--weight--body--bold--legacy: var(--pf-t--global--font--weight--body--bold);
+  --pf-t--global--font--weight--heading--bold--legacy: var(--pf-t--global--font--weight--body--bold);
+}
+
+:root .pf-v6-c-breadcrumb.pfk-crumbs {
+  --pf-v6-c-breadcrumb__item--FontSize: 0.8125rem;
+  --pf-v6-c-breadcrumb__link--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-breadcrumb__link--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-breadcrumb__link--TextDecorationLine: none;
+  --pf-v6-c-breadcrumb__link--m-current--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-breadcrumb__link--PaddingInlineStart: 0;
+  --pf-v6-c-breadcrumb__link--PaddingInlineEnd: 0;
+  --pf-v6-c-breadcrumb__item--MarginInlineEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-breadcrumb__item-divider--MarginInlineEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-breadcrumb__item-divider--Color: var(--pf-t--global--icon--color--subtle);
+}
+:root .pf-v6-c-tabs:is(.pfk-page-tabs, .hcc-tabs) {
+  --pf-v6-c-tabs--before--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-tabs__link--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-tabs__link--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-tabs__item--m-current__link--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-tabs__link--hover--BackgroundColor: transparent;
+  --pf-v6-c-tabs__link--BackgroundColor: transparent;
+  --pf-v6-c-tabs__link--ColumnGap: 0.375rem;
+  --pf-v6-c-tabs--link-accent--color: var(--pf-t--global--color--brand--default);
+  --pf-v6-c-tabs--link-accent--border-size: 2px;
+}
+:root .pf-v6-c-badge.pfk-tab-count {
+  --pf-v6-c-badge--m-read--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-badge--m-read--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-badge--m-read--BorderColor: transparent;
+  --pf-v6-c-badge--FontWeight: 500;
+}
+
+:root .pf-v6-c-button.pfk-on-wash {
+  --pf-v6-c-button--m-plain--BackgroundColor: color-mix(in srgb, var(--pf-t--global--background--color--primary--default) 70%, transparent);
+  --pf-v6-c-button--m-plain--hover--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--m-plain--hover--Color: var(--pf-t--global--icon--color--regular);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--MinWidth: 2rem;
+  --pf-v6-c-button--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-button--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+}
+:root .pf-v6-c-table.pfk-cc-table {
+  --pf-v6-c-table--BackgroundColor: transparent;
+  --pf-v6-c-table--cell--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-table__thead--cell--FontSize: var(--pf-t--global--font--size--body--sm);
+  --pf-v6-c-table__thead--cell--FontWeight: 500;
+  --pf-v6-c-table--m-compact__th--PaddingBlockStart: 0.625rem;
+  --pf-v6-c-table--m-compact__th--PaddingBlockEnd: 0.625rem;
+  --pf-v6-c-table--m-compact--cell--PaddingBlockStart: 0.75rem;
+  --pf-v6-c-table--m-compact--cell--PaddingBlockEnd: calc(0.75rem - var(--pf-t--global--border--width--divider--default));
+  --pf-v6-c-table--cell--PaddingInlineStart: 0.75rem;
+  --pf-v6-c-table--cell--PaddingInlineEnd: 0.75rem;
+  --pf-v6-c-table--cell--first-last-child--PaddingInline: var(--pf-t--global--spacer--md);
+  --pf-v6-c-table__sort--m-selected__button--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-table__sort--m-selected__sort-indicator--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-table__button--PaddingBlockStart: 0;
+  --pf-v6-c-table__button--PaddingBlockEnd: 0;
+  --pf-v6-c-table__button--PaddingInlineStart: 0;
+  --pf-v6-c-table__button--PaddingInlineEnd: 0;
+  --pf-v6-c-table__sort__button__text--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-table__sort-indicator--MarginInlineStart: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-table--m-compact--cell--first-last-child--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-table--m-compact--cell--first-last-child--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-table__tr--BorderBlockEndColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-table__tr--m-clickable--hover--BackgroundColor: var(--pf-t--global--background--color--primary--hover);
+  --pf-v6-c-table__tr--m-selected--BackgroundColor: var(--pf-t--color--blue--10);
+  --pf-v6-c-table__tr--m-selected--after--BorderInlineStartWidth: 0;
+  --pf-v6-c-table__sort-indicator--Color: var(--pf-t--global--text--color--regular);
+}
+:root:where([data-density="compact"]) :where(#main) .pf-v6-c-table.pfk-cc-table { --pf-v6-c-table--m-compact__th--PaddingBlockStart: 0.375rem; --pf-v6-c-table--m-compact__th--PaddingBlockEnd: 0.375rem; --pf-v6-c-table--m-compact--cell--PaddingBlockStart: 0.375rem; --pf-v6-c-table--m-compact--cell--PaddingBlockEnd: calc(0.375rem - var(--pf-t--global--border--width--divider--default)); }
+:root:where(.dark) .pf-v6-c-table.pfk-cc-table { --pf-v6-c-table__tr--m-selected--BackgroundColor: var(--pf-t--color--blue--80); }
+:root .pf-v6-c-table.pfk-cc-table .pf-v6-c-table__thead { --pf-v6-c-table--cell--Color: var(--pf-t--global--text--color--subtle); }
+:root .pf-v6-c-table.pfk-cc-table .pf-v6-c-table__tbody > .pf-v6-c-table__tr:last-child { --pf-v6-c-table__tr--BorderBlockEndWidth: 0; }
+:root .pf-v6-c-toolbar.pfk-list-toolbar {
+  --pf-v6-c-toolbar--PaddingBlockStart: 0;
+  --pf-v6-c-toolbar--PaddingBlockEnd: 0;
+  --pf-v6-c-toolbar__content--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-toolbar__content--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-toolbar--BackgroundColor: transparent;
+  --pf-v6-c-toolbar__item--ColumnGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-toolbar__content-section--ColumnGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-toolbar--ColumnGap: var(--pf-t--global--spacer--sm);
+}
+:root:root .pf-v6-c-text-input-group.pfk-pill-search {
+  --pf-v6-c-text-input-group__text--BorderRadius--base: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-text-input-group__text--BorderStartStartRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-text-input-group__text--BorderStartEndRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-text-input-group__text--BorderEndStartRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-text-input-group__text--BorderEndEndRadius: var(--pf-t--global--border--radius--pill);
+}
+:root .pf-v6-c-menu-toggle.pfk-filter-toggle {
+  --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-menu-toggle--before--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-menu-toggle--hover--before--BorderColor: var(--pf-t--global--border--color--control--default);
+  --pf-v6-c-menu-toggle--FontWeight: 500;
+  --pf-v6-c-menu-toggle--PaddingBlockStart: 0.375rem;
+  --pf-v6-c-menu-toggle--PaddingBlockEnd: 0.375rem;
+  --pf-v6-c-menu-toggle--PaddingInlineStart: 0.75rem;
+  --pf-v6-c-menu-toggle--PaddingInlineEnd: 0.75rem;
+  --pf-v6-c-menu-toggle--ColumnGap: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu-toggle__controls--Color: var(--pf-t--global--text--color--subtle);
+}
+:root .pf-v6-c-button.pfk-chip-toggle {
+  --pf-v6-c-button--m-tertiary--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-button--m-tertiary--hover--BorderColor: var(--pf-t--global--border--color--control--default);
+  --pf-v6-c-button--m-tertiary--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-tertiary--hover--Color: var(--pf-t--global--text--color--regular);
+}
+:root .pf-v6-c-button.pfk-chip-toggle[aria-pressed="false"] {
+  --pf-v6-c-button--m-tertiary--Color: var(--pf-t--global--text--color--subtle);
+}
+:root:root .pf-v6-c-button.pfk-row-link {
+  --pf-v6-c-button--m-link--m-inline--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-link--m-inline--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-link--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-link--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-link--FontWeight: 500;
+  --pf-v6-c-button--m-link--m-inline--FontWeight: 500;
+  --pf-v6-c-button--m-link--m-inline--TextDecorationLine: none;
+}
+:root .pf-v6-c-data-list.pfk-cc-list {
+  --pf-v6-c-data-list--BorderBlockStartWidth: 0;
+  --pf-v6-c-data-list__item--BorderBlockEndColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-data-list__item-row--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-data-list__item-row--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-data-list--m-compact__cell--PaddingBlockStart: 0;
+  --pf-v6-c-data-list--m-compact__cell--PaddingBlockEnd: 0;
+  --pf-v6-c-data-list__item--hover--BackgroundColor: var(--pf-t--global--background--color--primary--hover);
+}
+:root .pf-v6-c-description-list.pfk-cc-facts {
+  --pf-v6-c-description-list--RowGap: 0;
+  --pf-v6-c-description-list__term--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-description-list__term--FontWeight: var(--pf-t--global--font--weight--body--default);
+  --pf-v6-c-description-list__text--Color: var(--pf-t--global--text--color--subtle);
+}
+:root:root[data-glass] {
+  --pf-t--global--background--color--glass--primary--default: color-mix(in srgb, var(--pf-t--color--white) 52%, transparent);
+  --pf-t--global--background--color--primary--default: color-mix(in srgb, var(--pf-t--color--white) 62%, transparent);
+  --pf-t--global--background--color--secondary--default: color-mix(in srgb, var(--pf-t--color--white) 30%, transparent);
+  --pf-t--global--background--filter--glass--blur--primary: blur(24px) saturate(1.4);
+  --pf-t--global--border--color--glass--default: color-mix(in srgb, var(--pf-t--color--white) 72%, transparent);
+  --pf-t--global--border--color--main--default: color-mix(in srgb, var(--pf-t--color--white) 72%, transparent);
+  --pf-t--global--box-shadow--glass--default: none;
+  --pf-t--global--background--image--default: none;
+  --pf-v6-c-card--BackgroundColor: color-mix(in srgb, var(--pf-t--color--white) 62%, transparent);
+  --pf-v6-c-card--BorderColor: color-mix(in srgb, var(--pf-t--color--white) 72%, transparent);
+}
+:root:root[data-glass="sand"] { --pf-t--global--background--color--secondary--default: color-mix(in srgb, var(--pf-t--color--white) 45%, transparent); }
+:root:root.dark[data-glass] { --pf-t--global--background--color--glass--primary--default: color-mix(in srgb, var(--pf-t--color--gray--90) 66%, transparent); --pf-t--global--background--color--primary--default: color-mix(in srgb, var(--pf-t--color--gray--90) 58%, transparent); --pf-t--global--background--color--secondary--default: color-mix(in srgb, var(--pf-t--color--black) 45%, transparent); --pf-t--global--background--filter--glass--blur--primary: blur(24px) saturate(1.4); --pf-t--global--border--color--glass--default: color-mix(in srgb, var(--pf-t--color--white) 10%, transparent); --pf-t--global--border--color--main--default: color-mix(in srgb, var(--pf-t--color--white) 10%, transparent); --pf-v6-c-card--BackgroundColor: color-mix(in srgb, var(--pf-t--color--gray--90) 58%, transparent); --pf-v6-c-card--BorderColor: color-mix(in srgb, var(--pf-t--color--white) 10%, transparent); }
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {:root:root[data-glass], :root:root.dark[data-glass] { --pf-t--global--background--color--glass--primary--default: var(--pf-t--color--white); --pf-t--global--background--color--primary--default: var(--pf-t--color--white); --pf-t--global--background--color--secondary--default: var(--pf-t--color--gray--10); --pf-t--global--background--filter--glass--blur--primary: none; --pf-t--global--border--color--glass--default: var(--pf-t--color--gray--20); --pf-t--global--border--color--main--default: var(--pf-t--color--gray--20); --pf-v6-c-card--BackgroundColor: var(--pf-t--color--white); --pf-v6-c-card--BorderColor: var(--pf-t--color--gray--20); }}
+:root[data-density="compact"] #main {
+  --pf-v6-c-card--first-child--PaddingBlockStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--child--PaddingBlockEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--child--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--child--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-data-list__cell--PaddingBlockStart: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-data-list__cell--PaddingBlockEnd: var(--pf-t--global--spacer--xs);
+}
+:root:root .pfk-lpv .pf-v6-c-button.pf-m-secondary:not(.pf-m-danger) {
+  --pf-v6-c-button--BackgroundColor: color-mix(in srgb, var(--pf-t--global--text--color--inverse) 14%, transparent);
+  --pf-v6-c-button--hover--BackgroundColor: color-mix(in srgb, var(--pf-t--global--text--color--inverse) 22%, transparent);
+  --pf-v6-c-button--m-clicked--BackgroundColor: color-mix(in srgb, var(--pf-t--global--text--color--inverse) 22%, transparent);
+  --pf-v6-c-button--m-secondary--Color: var(--pf-t--global--text--color--inverse);
+  --pf-v6-c-button--m-secondary--hover--Color: var(--pf-t--global--text--color--inverse);
+  --pf-v6-c-button--m-secondary--m-clicked--Color: var(--pf-t--global--text--color--inverse);
+}
+
+:root .pf-v6-c-description-list.hcc-shortcuts {
+  --pf-v6-c-description-list--m-horizontal__term--width: minmax(0, 1fr);
+  --pf-v6-c-description-list--m-horizontal__description--width: max-content;
+}
+:root .pf-v6-c-form-control {
+  --pf-v6-c-form-control--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-form-control--LineHeight: 1.25rem;
+}
+:root .pf-v6-c-text-input-group.pfk-input-group {
+  --pf-v6-c-text-input-group__text-input--FontSize: var(--pf-t--global--font--size--body--default);
+}
+
+:root .pf-v6-c-menu-toggle.pfk-select {
+  --pf-v6-c-menu-toggle--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-menu-toggle--FontWeight: var(--pf-t--global--font--weight--body--default);
+}
+:root .pf-v6-c-form {
+  --pf-v6-c-form__label-text--FontWeight: 500;
+  --pf-v6-c-form__label--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-form__group-label--PaddingBlockEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-form__label-required--Color: var(--pf-t--global--text--color--status--danger--default);
+  --pf-v6-c-form--GridGap: var(--pf-t--global--spacer--md);
+}
+:root .pf-v6-c-helper-text { --pf-v6-c-helper-text__item-text--Color: var(--pf-t--global--text--color--subtle); --pf-v6-c-helper-text--FontSize: var(--pf-t--global--font--size--body--sm); }
+:root .pf-v6-c-check { --pf-v6-c-check--GridGap: var(--pf-t--global--spacer--xs) var(--pf-t--global--spacer--sm); }
+:root .pf-v6-c-radio { --pf-v6-c-radio--GridGap: var(--pf-t--global--spacer--xs) var(--pf-t--global--spacer--sm); }
+:root .pf-v6-c-switch {
+  --pf-v6-c-switch__toggle--Height: 1.25rem;
+  --pf-v6-c-switch__toggle--Width: 2rem;
+  --pf-v6-c-switch__toggle--BorderWidth: var(--pf-t--global--border--width--strong);
+  --pf-v6-c-switch__toggle--BorderColor: var(--pf-t--global--border--color--on-secondary);
+  --pf-v6-c-switch__toggle--BackgroundColor: color-mix(in oklab, var(--pf-t--color--gray--20) 90%, transparent);
+  --pf-v6-c-switch__toggle--BorderRadius: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-switch__toggle--before--Width: 1rem;
+  --pf-v6-c-switch__toggle--before--Height: 1rem;
+  --pf-v6-c-switch__toggle--before--InsetInlineStart: 0.125rem;
+  --pf-v6-c-switch__toggle--before--BorderRadius: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-switch__input--not-checked__toggle--before--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-switch__input--checked__toggle--BackgroundColor: var(--pf-t--global--color--brand--default);
+  --pf-v6-c-switch__input--checked__toggle--BorderColor: var(--pf-t--global--color--brand--default);
+  --pf-v6-c-switch__input--checked__toggle--BorderWidth: var(--pf-t--global--border--width--strong);
+  --pf-v6-c-switch__input--checked__toggle--before--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-switch__input--checked__toggle--before--TranslateX: 0.75rem;
+  --pf-v6-c-switch__input--checked__label--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-switch__input--not-checked__label--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-switch__input--disabled__toggle--BackgroundColor: color-mix(in oklab, var(--pf-t--color--gray--20) 90%, transparent);
+  --pf-v6-c-switch__input--disabled__toggle--BorderColor: var(--pf-t--global--border--color--on-secondary);
+  --pf-v6-c-switch__input--disabled__toggle--before--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-switch__input--disabled__label--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-switch--ColumnGap: var(--pf-t--global--spacer--sm);
+}
+:root:where(.pf-v6-theme-dark) .pf-v6-c-switch { --pf-v6-c-switch__toggle--BorderColor: var(--pf-t--global--border--color--nonstatus--gray--default); --pf-v6-c-switch__toggle--BackgroundColor: color-mix(in oklab, var(--pf-t--color--gray--70) 90%, transparent); --pf-v6-c-switch__input--disabled__toggle--BackgroundColor: color-mix(in oklab, var(--pf-t--color--gray--70) 90%, transparent); --pf-v6-c-switch__input--disabled__toggle--BorderColor: var(--pf-t--global--border--color--nonstatus--gray--default); }
+:root.pf-v6-theme-dark .pf-v6-c-switch { --pf-v6-c-switch__input--checked__toggle--before--BackgroundColor: var(--pf-t--global--background--color--primary--default); }
+:root:not(.pf-v6-theme-dark) {
+  --pf-t--global--box-shadow--sm: 0 1px 2px 0 rgb(41 41 41 / 0.06), 0 1px 3px 0 rgb(41 41 41 / 0.05);
+  --pf-t--global--box-shadow--sm--top: 0 -1px 2px 0 rgb(41 41 41 / 0.05), 0 -4px 8px -4px rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--sm--bottom: 0 1px 2px 0 rgb(41 41 41 / 0.05), 0 4px 8px -4px rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--sm--left: -1px 0 2px 0 rgb(41 41 41 / 0.05), -4px 0 8px -4px rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--sm--right: 1px 0 2px 0 rgb(41 41 41 / 0.05), 4px 0 8px -4px rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--md: 0 0 0 1px rgb(21 21 21 / 0.05), 0 1px 2px 0 rgb(41 41 41 / 0.06), 0 8px 24px -4px rgb(41 41 41 / 0.14);
+  --pf-t--global--box-shadow--md--top: 0 -1px 2px 0 rgb(41 41 41 / 0.06), 0 -8px 24px -4px rgb(41 41 41 / 0.14);
+  --pf-t--global--box-shadow--md--bottom: 0 1px 2px 0 rgb(41 41 41 / 0.06), 0 8px 24px -4px rgb(41 41 41 / 0.14);
+  --pf-t--global--box-shadow--md--left: -1px 0 2px 0 rgb(41 41 41 / 0.06), -8px 0 24px -4px rgb(41 41 41 / 0.14);
+  --pf-t--global--box-shadow--md--right: 1px 0 2px 0 rgb(41 41 41 / 0.06), 8px 0 24px -4px rgb(41 41 41 / 0.14);
+  --pf-t--global--box-shadow--lg: 0 1px 1px 0 rgb(41 41 41 / 0.04), 0 6px 24px 0 rgb(41 41 41 / 0.1), 0 9px 48px 0 rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--lg--top: 0 -1px 1px 0 rgb(41 41 41 / 0.04), 0 -6px 24px 0 rgb(41 41 41 / 0.1), 0 -9px 48px 0 rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--lg--bottom: 0 1px 1px 0 rgb(41 41 41 / 0.04), 0 6px 24px 0 rgb(41 41 41 / 0.1), 0 9px 48px 0 rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--lg--left: -1px 0 1px 0 rgb(41 41 41 / 0.04), -6px 0 24px 0 rgb(41 41 41 / 0.1), -9px 0 48px 0 rgb(41 41 41 / 0.08);
+  --pf-t--global--box-shadow--lg--right: 1px 0 1px 0 rgb(41 41 41 / 0.04), 6px 0 24px 0 rgb(41 41 41 / 0.1), 9px 0 48px 0 rgb(41 41 41 / 0.08);
+}
+:root.pf-v6-theme-dark, .dark, [data-theme="dark"] {
+  --pf-t--global--box-shadow--sm: 0 1px 2px 0 rgb(0 0 0 / 0.4), 0 1px 3px 0 rgb(0 0 0 / 0.3);
+  --pf-t--global--box-shadow--sm--top: 0 -1px 2px 0 rgb(0 0 0 / 0.4), 0 -4px 8px -4px rgb(0 0 0 / 0.5);
+  --pf-t--global--box-shadow--sm--bottom: 0 1px 2px 0 rgb(0 0 0 / 0.4), 0 4px 8px -4px rgb(0 0 0 / 0.5);
+  --pf-t--global--box-shadow--sm--left: -1px 0 2px 0 rgb(0 0 0 / 0.4), -4px 0 8px -4px rgb(0 0 0 / 0.5);
+  --pf-t--global--box-shadow--sm--right: 1px 0 2px 0 rgb(0 0 0 / 0.4), 4px 0 8px -4px rgb(0 0 0 / 0.5);
+  --pf-t--global--box-shadow--md: 0 0 0 1px var(--pf-t--global--border--color--subtle), 0 1px 2px 0 rgb(0 0 0 / 0.5), 0 8px 24px -4px rgb(0 0 0 / 0.6);
+  --pf-t--global--box-shadow--md--top: 0 -1px 2px 0 rgb(0 0 0 / 0.5), 0 -8px 24px -4px rgb(0 0 0 / 0.6);
+  --pf-t--global--box-shadow--md--bottom: 0 1px 2px 0 rgb(0 0 0 / 0.5), 0 8px 24px -4px rgb(0 0 0 / 0.6);
+  --pf-t--global--box-shadow--md--left: -1px 0 2px 0 rgb(0 0 0 / 0.5), -8px 0 24px -4px rgb(0 0 0 / 0.6);
+  --pf-t--global--box-shadow--md--right: 1px 0 2px 0 rgb(0 0 0 / 0.5), 8px 0 24px -4px rgb(0 0 0 / 0.6);
+  --pf-t--global--box-shadow--lg: 0 0 0 1px var(--pf-t--global--border--color--subtle), 0 6px 24px 0 rgb(0 0 0 / 0.5), 0 9px 48px 0 rgb(0 0 0 / 0.4);
+  --pf-t--global--box-shadow--lg--top: 0 -6px 24px 0 rgb(0 0 0 / 0.5), 0 -9px 48px 0 rgb(0 0 0 / 0.4);
+  --pf-t--global--box-shadow--lg--bottom: 0 6px 24px 0 rgb(0 0 0 / 0.5), 0 9px 48px 0 rgb(0 0 0 / 0.4);
+  --pf-t--global--box-shadow--lg--left: -6px 0 24px 0 rgb(0 0 0 / 0.5), -9px 0 48px 0 rgb(0 0 0 / 0.4);
+  --pf-t--global--box-shadow--lg--right: 6px 0 24px 0 rgb(0 0 0 / 0.5), 9px 0 48px 0 rgb(0 0 0 / 0.4);
+}
+:root .pf-v6-c-page__main-section { --pf-v6-c-page__main-section--m-limit-width--MaxWidth: 90rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --pf-t--global--motion--duration--xs: 1ms;
+    --pf-t--global--motion--duration--sm: 1ms;
+    --pf-t--global--motion--duration--md: 1ms;
+    --pf-t--global--motion--duration--lg: 1ms;
+    --pf-t--global--motion--duration--xl: 1ms;
+    --pf-t--global--motion--duration--2xl: 1ms;
+    --pf-t--global--motion--duration--3xl: 1ms;
+    --pf-t--global--motion--duration--fade--short: 1ms;
+    --pf-t--global--motion--duration--fade--default: 1ms;
+    --pf-t--global--motion--duration--fade--long: 1ms;
+    --pf-t--global--motion--duration--slide-in--short: 1ms;
+    --pf-t--global--motion--duration--slide-in--default: 1ms;
+    --pf-t--global--motion--duration--slide-in--long: 1ms;
+    --pf-t--global--motion--duration--slide-out--short: 1ms;
+    --pf-t--global--motion--duration--slide-out--default: 1ms;
+    --pf-t--global--motion--duration--slide-out--long: 1ms;
+    --pf-t--global--motion--duration--icon--short: 1ms;
+    --pf-t--global--motion--duration--icon--default: 1ms;
+    --pf-t--global--motion--duration--icon--long: 1ms;
+    --pf-t--global--motion--delay--short: 0s;
+    --pf-t--global--motion--delay--default: 0s;
+    --pf-t--global--motion--delay--long: 0s;
+  }
+}
+
+:root .pf-v6-c-masthead {
+  --pf-v6-c-masthead--PaddingBlock: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-masthead--PaddingInline: var(--pf-t--global--spacer--md);
+  --pf-v6-c-masthead__main--ColumnGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-masthead__main--MarginInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-masthead__content--ColumnGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-masthead__logo--Width: auto;
+  --pf-v6-c-masthead__toggle--Size: var(--pf-t--global--icon--size--md);
+  --pf-v6-c-masthead--m-display-inline--breakpoint--xl--GridTemplateColumns: var(--pf-v6-c-page--m-dock--c-masthead--m-display-inline--GridTemplateColumns);
+}
+
+:root .pf-v6-c-masthead .pf-v6-c-toolbar {
+  --pf-v6-c-toolbar__group--ColumnGap: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-toolbar__content-section--ColumnGap: var(--pf-t--global--spacer--sm);
+}
+
+@media (min-width: 75rem) {
+  :root .pf-v6-c-page__sidebar {
+    --pf-v6-c-page__sidebar--BackgroundColor: transparent;
+    --pf-v6-c-page__sidebar--BackdropFilter: none;
+  }
+}
+
+:root .pf-v6-c-button.pfs-ask {
+  --pf-v6-c-button--m-plain--hover--Color: var(--pf-t--global--color--nonstatus--purple--hover);
+  --pf-v6-c-button--m-plain--m-clicked--Color: var(--pf-t--global--color--nonstatus--purple--clicked);
+}
+:root .pf-v6-c-button.pfs-ask[aria-pressed="true"] {
+  --pf-v6-c-button--m-plain--BackgroundColor: color-mix(in srgb, var(--pf-t--global--color--nonstatus--purple--default) 14%, transparent);
+  --pf-v6-c-button--m-plain--hover--BackgroundColor: color-mix(in srgb, var(--pf-t--global--color--nonstatus--purple--default) 20%, transparent);
+}
+
+:root:is([data-shell="masthead"], [data-shell="pf"]) .pf-v6-c-page {
+  --pf-v6-c-page__main-breadcrumb--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-page__main-breadcrumb--m-sticky-top--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+}
+:root[data-shell="pf"] .pf-v6-c-page {
+  --pf-v6-c-page__main-section--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+}
+
+@media (min-width: 75rem) {
+  :root[data-shell="pf"] .pf-v6-c-page__sidebar {
+    --pf-v6-c-page__sidebar--BackgroundColor: transparent;
+  }
+}
+
+:root:is([data-glass], [data-material]) #main .pf-v6-c-page__main-group {
+  --pf-v6-c-page--section--m-sticky-top--BackgroundColor: transparent;
+}
+
+:root[data-shell="pf"] #main[data-stuck] .hcc-pg > header .pf-v6-c-title {
+  --pf-v6-c-title--m-2xl--FontSize: var(--pf-t--global--font--size--heading--md);
+}
+
+:root[data-shell="pf"] .pf-v6-c-page {
+  --pf-v6-c-page__main-breadcrumb--PaddingInlineStart: var(--pf-v6-c-page__main-section--PaddingInlineStart);
+  --pf-v6-c-page__main-breadcrumb--PaddingInlineEnd: var(--pf-v6-c-page__main-section--PaddingInlineEnd);
+}
+
+:root .pf-v6-c-modal-box.hcc-settings {
+  --pf-v6-c-modal-box--BoxShadow: var(--pf-t--global--box-shadow--lg);
+  --pf-v6-c-modal-box__body--PaddingBlockStart: 0;
+  --pf-v6-c-modal-box__body--PaddingInlineEnd: 0;
+  --pf-v6-c-modal-box__body--PaddingInlineStart: 0;
+  --pf-v6-c-modal-box__body--last-child--PaddingBlockEnd: 0;
+  --pf-v6-c-modal-box__close--InsetBlockStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-modal-box__close--InsetInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-modal-box__close--sibling--MarginInlineEnd: 0;
+}
+
+:root .hcc-settings .pf-v6-c-sidebar.hcc-settings-frame {
+  --pf-v6-c-sidebar__main--md--AlignItems: stretch;
+  --pf-v6-c-sidebar__panel--md--FlexBasis: 14rem;
+  --pf-v6-c-sidebar__panel--BoxShadow: none;
+  --pf-v6-c-sidebar--inset: var(--pf-t--global--spacer--md);
+  --pf-v6-c-sidebar--xl--inset: var(--pf-t--global--spacer--md);
+}
+
+:root .hcc-settings .pf-v6-c-tabs.hcc-settings-tabs {
+  --pf-v6-c-tabs--m-vertical--MaxWidth: none;
+  --pf-v6-c-tabs--m-vertical--Width: 100%;
+  --pf-v6-c-tabs--m-vertical--inset: 0;
+  --pf-v6-c-tabs--m-vertical__list--before--BorderInlineStartWidth: 0;
+  --pf-v6-c-tabs__item--m-current__link--after--BorderWidth: 0;
+  --pf-v6-c-tabs__item--m-current__link--BackgroundColor: var(--pf-t--global--background--color--floating--default);
+  --pf-v6-c-tabs__link--BorderRadius: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-tabs--m-vertical__item--PaddingInlineStart: 0;
+  --pf-v6-c-tabs--m-vertical__item--PaddingInlineEnd: 0;
+  --pf-v6-c-tabs__item--PaddingBlockStart: 0;
+  --pf-v6-c-tabs__item--PaddingBlockEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-tabs__link--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-tabs__link--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+}
+
+@media (min-width: 48rem) {
+  :root .hcc-settings .pf-v6-c-tabs.hcc-settings-tabs {
+    --pf-v6-c-tabs--m-expandable--PaddingBlockStart: 0;
+    --pf-v6-c-tabs--m-expandable--PaddingBlockEnd: 0;
+    --pf-v6-c-tabs--m-expandable--PaddingInlineStart: 0;
+    --pf-v6-c-tabs--m-expandable--PaddingInlineEnd: 0;
+  }
+}
+
+:root .pf-v6-c-card.hcc-settings-card {
+
+  --pf-v6-c-card--m-compact--first-child--PaddingBlockStart: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-card--m-compact--child--PaddingInlineStart: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-card--m-compact--child--PaddingInlineEnd: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-card--m-compact--child--PaddingBlockEnd: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-card--m-compact__title--not--last-child--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-card--m-compact__title-text--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-card__title-text--FontWeight: var(--pf-t--global--font--weight--body--bold);
+}
+
+:root .pf-v6-c-menu.hcc-ws-menu {
+  --pf-v6-c-menu--Width: 40rem;
+  --pf-v6-c-menu__footer--BorderWidth: var(--pf-t--global--border--width--divider--default);
+  --pf-v6-c-menu__footer--BorderColor: var(--pf-t--global--border--color--default);
+
+  --pf-v6-c-menu--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__group-title--PaddingBlockStart: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu__group-title--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__group-title--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__group-title--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__search--PaddingInlineStart: 0;
+  --pf-v6-c-menu__search--PaddingInlineEnd: 0;
+  --pf-v6-c-menu__search--PaddingBlockStart: 0;
+  --pf-v6-c-menu__search--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__list--PaddingBlockStart: 0;
+  --pf-v6-c-menu__list--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item-main--ColumnGap: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-menu__footer--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__footer--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__footer--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__footer--PaddingInlineEnd: 0;
+}
+:root .pf-v6-c-menu.hcc-ws-menu .pf-v6-c-menu__list-item.hcc-ws-org-on {
+  --pf-v6-c-menu__list-item--BackgroundColor: var(--pf-v6-c-menu__list-item--hover--BackgroundColor);
+}
+:root .pf-v6-c-label.hcc-ws-tile {
+  --pf-v6-c-label--BorderRadius: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-label--m-compact--PaddingInlineStart: 0;
+  --pf-v6-c-label--m-compact--PaddingInlineEnd: 0;
+  --pf-v6-c-label--m-compact--PaddingBlockStart: 0;
+  --pf-v6-c-label--m-compact--PaddingBlockEnd: 0;
+}
+
+:root .pf-v6-c-description-list:is(.hcc-settings-facts, .hcc-settings-keys) {
+  --pf-v6-c-description-list__term--FontWeight: var(--pf-t--global--font--weight--body--default);
+}
+:root .pf-v6-c-description-list.hcc-settings-keys {
+  --pf-v6-c-description-list--m-compact--RowGap: 0;
+}
+
+:root .pf-v6-c-page {
+  --pf-v6-c-page__main-container--AlignSelf: stretch;
+}
+
+:root .hcc-settings-body .pf-v6-c-form {
+  --pf-v6-c-form--GridGap: var(--pf-t--global--spacer--xl);
+}
+
+:root .hcc-settings .pf-v6-c-tabs.hcc-settings-tabs .pf-v6-c-tabs__item.pf-m-current {
+  --pf-v6-c-tabs__link--BackgroundColor: var(--pf-v6-c-tabs__item--m-current__link--BackgroundColor);
+}
+
+:root .pf-v6-c-button.hcc-svc-star[aria-pressed="true"] {
+  --pf-v6-c-button--m-plain--BackgroundColor: transparent;
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--icon--color--favorite--default);
+  --pf-v6-c-button--m-plain__icon--Color: var(--pf-t--global--icon--color--favorite--default);
+  --pf-v6-c-button--m-plain--hover--Color: var(--pf-t--global--icon--color--favorite--hover);
+  --pf-v6-c-button--m-plain--m-clicked--Color: var(--pf-t--global--icon--color--favorite--clicked);
+}
+:root .hcc-svc .pf-v6-c-description-list {
+  --pf-v6-c-description-list__term--FontSize: var(--hcc-svc-facts--FontSize);
+  --pf-v6-c-description-list__description--FontSize: var(--hcc-svc-facts--FontSize);
+}
+
+:root .pf-v6-c-card.pfk-banner-card { --pf-v6-c-card--BorderWidth: 0; }
+
+@media (min-width: 48rem) {
+  :root:is([data-shell="sidebar"], [data-shell="masthead"]) .pf-v6-c-page {
+    --pf-v6-c-page--inset: var(--hcc-shell-sb--Inset);
+    --pf-v6-c-page__sidebar-body--PaddingInlineStart: var(--hcc-shell-sb--Inset);
+    --pf-v6-c-page__sidebar-body--PaddingInlineEnd: var(--hcc-shell-sb--Inset);
+    --pf-v6-c-page__main-container--BorderBlockStartWidth: var(--pf-t--global--border--width--regular);
+    --pf-v6-c-page__main-container--BorderBlockEndWidth: var(--pf-t--global--border--width--regular);
+    --pf-v6-c-page__main-container--BorderInlineStartWidth: var(--pf-t--global--border--width--regular);
+    --pf-v6-c-page__main-container--BorderInlineEndWidth: var(--pf-t--global--border--width--regular);
+    --pf-v6-c-page__main-container--BorderColor: var(--pf-t--global--border--color--default);
+    --pf-v6-c-page__main-container--BoxShadow: var(--pf-t--global--box-shadow--sm);
+  }
+  :root[data-shell="masthead"] .pf-v6-c-page {
+    --pf-v6-c-page__main-container--MaxHeight: calc(100% - var(--hcc-shell-sb--Inset));
+  }
+
+  :root:is([data-shell="sidebar"], [data-shell="masthead"]):is([data-glass], .pf-v6-theme-glass) .pf-v6-c-page {
+    --pf-v6-c-page__main-container--BorderColor: var(--pf-t--global--border--color--main--default);
+  }
+}
+
+:root.pf-v6-theme-dark:is([data-shell="sidebar"], [data-shell="masthead"]):not([data-glass], .pf-v6-theme-glass) .pf-v6-c-page {
+  --pf-v6-c-page--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+}
+:root:is(.pf-v6-theme-dark, [data-glass], .pf-v6-theme-glass) .hcc-shell-ctx .pf-v6-c-text-input-group.hcc-searchbar {
+  --pf-v6-c-text-input-group--BackgroundColor: var(--hcc-shell-nav--control--BackgroundColor);
+}
+:root:is(.pf-v6-theme-dark, [data-glass], .pf-v6-theme-glass) .hcc-shell-ctx .pf-v6-c-text-input-group.hcc-searchbar:hover {
+  --pf-v6-c-text-input-group--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+}
+
+:root .hcc-ssb .pf-v6-c-nav.hcc-sb-nav {
+  --pf-v6-c-nav__link--PaddingInlineStart: var(--hcc-shell-sb-row--PaddingInline);
+  --pf-v6-c-nav__link--PaddingInlineEnd: var(--hcc-shell-sb-row--PaddingInline);
+  --pf-v6-c-nav__link--ColumnGap: var(--hcc-shell-sb-row--Gap);
+  --pf-v6-c-nav__list--RowGap: var(--hcc-shell-sb-list--RowGap);
+  --pf-v6-c-nav__item--RowGap: var(--hcc-shell-sb-list--RowGap);
+  --pf-v6-c-nav--RowGap: var(--pf-t--global--spacer--lg);
+  --pf-v6-c-nav__link--hover--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-nav__link--m-current--BackgroundColor: var(--hcc-shell-nav--current--BackgroundColor);
+  --pf-v6-c-nav__link-icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-nav__link-icon--hover--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-nav__link--hover__link-icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-nav__link--m-current__link-icon--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-nav__section-title--PaddingInlineStart: var(--hcc-shell-sb-row--PaddingInline);
+  --pf-v6-c-nav__section-title--PaddingInlineEnd: var(--hcc-shell-sb-row--PaddingInline);
+  --pf-v6-c-nav__section-title--PaddingBlockStart: 0;
+  --pf-v6-c-nav__section-title--PaddingBlockEnd: var(--hcc-shell-sb-cap--PaddingBlockEnd);
+}
+
+:root .hcc-ssb .pf-v6-c-button.hcc-ssb-fold {
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-plain--m-clicked--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-plain__icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--hover__icon--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-clicked__icon--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--m-plain--hover--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-button--m-plain--m-clicked--BackgroundColor: var(--hcc-shell-nav--clicked--BackgroundColor);
+  --pf-v6-c-button--MinWidth: var(--hcc-hdr-action--Size);
+  --pf-v6-c-button--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-button--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-button--m-plain--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-button--m-plain--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+}
+
+:root .hcc-ssb .hcc-sb-ws .pf-v6-c-menu-toggle {
+  --pf-v6-c-menu-toggle--BackgroundColor: var(--hcc-shell-nav--control--BackgroundColor);
+  --pf-v6-c-menu-toggle--hover--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--expanded--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--hover--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--expanded--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu-toggle--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu-toggle--PaddingInlineStart: var(--hcc-shell-sb-row--PaddingInline);
+  --pf-v6-c-menu-toggle--PaddingInlineEnd: var(--hcc-shell-sb-row--PaddingInline);
+  --pf-v6-c-menu-toggle--Gap: var(--hcc-shell-sb-row--Gap);
+}
+:root .hcc-ssb .hcc-sb-account .pf-v6-c-menu-toggle.pf-m-plain {
+  --pf-v6-c-menu-toggle--m-plain--BackgroundColor: var(--hcc-shell-nav--control--BackgroundColor);
+  --pf-v6-c-menu-toggle--m-plain--hover--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--m-plain--expanded--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--m-plain--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-menu-toggle--PaddingBlockStart: 0;
+  --pf-v6-c-menu-toggle--PaddingBlockEnd: 0;
+  --pf-v6-c-menu-toggle--m-plain--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu-toggle--m-plain--PaddingInlineEnd: var(--hcc-shell-sb--Inset);
+  --pf-v6-c-menu-toggle--Gap: var(--hcc-shell-sb-row--Gap);
+}
+
+:root .hcc-shell-ctx .pf-v6-c-text-input-group.hcc-searchbar {
+  --pf-v6-c-text-input-group__text--BorderRadius--base: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-text-input-group__icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-text-input-group__main--m-icon__text-input--PaddingInlineStart: calc(var(--pf-t--global--spacer--md) + var(--pf-t--global--icon--size--lg) + var(--pf-t--global--spacer--xs));
+}
+:root .hcc-shell-ctx .pf-v6-c-text-input-group.hcc-searchbar:hover {
+  --pf-v6-c-text-input-group--BackgroundColor: var(--pf-t--global--background--color--secondary--hover);
+}
+:root .hcc-shell-ctx .pf-v6-c-breadcrumb.hcc-crumbs {
+  --pf-v6-c-breadcrumb__item--FontWeight: var(--hcc-weight--medium);
+}
+:root .hcc-shell-ctx .pf-v6-c-button.pf-m-plain.hcc-hdr-action {
+  --pf-v6-c-button--m-plain--hover--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-button--m-plain--m-clicked--BackgroundColor: var(--hcc-shell-nav--clicked--BackgroundColor);
+}
+
+:root .hcc-shell-mh .pf-v6-c-menu-toggle:is(.hcc-mh-ws, .hcc-mh-place) {
+  --pf-v6-c-menu-toggle--BackgroundColor: var(--pf-t--global--background--color--primary--default);
+  --pf-v6-c-menu-toggle--hover--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--expanded--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--hover--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--expanded--BorderWidth: 0;
+}
+:root:is(.pf-v6-theme-dark, [data-glass], .pf-v6-theme-glass) .hcc-shell-mh .pf-v6-c-menu-toggle:is(.hcc-mh-ws, .hcc-mh-place) {
+  --pf-v6-c-menu-toggle--BackgroundColor: var(--hcc-shell-nav--control--BackgroundColor);
+}
+
+:root .hcc-pg > header .pf-v6-c-title.pf-m-2xl {
+  --pf-v6-c-title--m-2xl--FontWeight: var(--pf-t--global--font--weight--body--bold);
+}
+:root:is([data-shell="sidebar"], [data-shell="masthead"]) .hcc-pg {
+  --pf-v6-c-page__main-section--PaddingBlockStart: var(--pf-t--global--spacer--lg);
+  --pf-v6-c-page__main-section--PaddingBlockEnd: var(--pf-t--global--spacer--xl);
+
+  --pf-v6-c-page__main-section--RowGap: var(--pf-t--global--spacer--sm);
+}
+@media (max-width: 47.99rem) {
+  :root[data-shell="sidebar"] .hcc-pg {
+    --pf-v6-c-page__main-section--PaddingInlineStart: var(--pf-t--global--spacer--md);
+    --pf-v6-c-page__main-section--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  }
+}
+
+:root .pf-v6-c-menu:not(.hcc-cc-menu) {
+  --pf-v6-c-menu--BorderRadius: var(--hcc-menu--BorderRadius);
+  --pf-v6-c-menu__content--RowGap: 0;
+  --pf-v6-c-menu__item--BorderRadius: var(--hcc-menu-item--BorderRadius);
+
+  --pf-v6-c-menu__list--PaddingBlockStart: 0px;
+  --pf-v6-c-menu__list--PaddingBlockEnd: 0px;
+}
+:root .pf-v6-c-menu.hcc-nav-menu {
+  --pf-v6-c-menu__item--PaddingBlockStart: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu__item--PaddingBlockEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu__item--PaddingInlineStart: var(--hcc-nav-menu-item--PaddingInline);
+  --pf-v6-c-menu__item--PaddingInlineEnd: var(--hcc-nav-menu-item--PaddingInline);
+  --pf-v6-c-menu__item--BorderRadius: var(--hcc-nav-menu-item--BorderRadius);
+}
+
+:root .pf-v6-c-menu.hcc-ws-menu {
+  --pf-v6-c-menu--Width: 37rem;
+  --pf-v6-c-menu--RowGap: 0;
+  --pf-v6-c-menu--PaddingBlockStart: 0;
+  --pf-v6-c-menu--PaddingBlockEnd: 0;
+  --pf-v6-c-menu--PaddingInlineStart: 0;
+  --pf-v6-c-menu--PaddingInlineEnd: 0;
+  --pf-v6-c-menu__list--PaddingBlockStart: 0px;
+  --pf-v6-c-menu__list--PaddingBlockEnd: 0px;
+  --pf-v6-c-menu__search--PaddingBlockEnd: 0;
+  --pf-v6-c-menu__item-main--ColumnGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__footer--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__footer--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__footer--PaddingInlineStart: calc(var(--pf-t--global--spacer--xs) + var(--hcc-nav-menu-item--PaddingInline));
+  --pf-v6-c-menu__footer--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__footer--BorderColor: var(--pf-t--global--border--color--default);
+}
+
+:root .pf-v6-c-label.hcc-ws-tile.pf-m-outline {
+  --pf-v6-c-label--m-outline--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-label--Color: var(--pf-t--global--icon--color--subtle);
+}
+
+:root .pf-v6-c-menu:not(.hcc-cc-menu, .hcc-nav-menu) {
+  --pf-v6-c-menu__item--m-selected__item-select-icon--Color: var(--pf-t--global--icon--color--regular);
+}
+:root .pf-v6-c-menu.hcc-appearance-menu {
+  --pf-v6-c-menu--Width: auto;
+  --pf-v6-c-menu--MinWidth: 13rem;
+}
+:root .pf-v6-c-menu:is(.hcc-user-menu, .hcc-appearance-menu) {
+  --pf-v6-c-menu__group-title--PaddingBlockStart: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu__group-title--PaddingBlockEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-menu__group-title--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__group-title--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+}
+
+:root .pf-v6-c-tabs.hcc-gs-tabs {
+  --pf-v6-c-tabs__item--PaddingBlockStart: 0;
+  --pf-v6-c-tabs__item--PaddingBlockEnd: 0;
+  --pf-v6-c-tabs__item--PaddingInlineStart: 0;
+  --pf-v6-c-tabs__item--PaddingInlineEnd: 0;
+  --pf-v6-c-tabs__link--PaddingBlockStart: var(--hcc-gs-tab--PaddingBlock);
+  --pf-v6-c-tabs__link--PaddingBlockEnd: var(--hcc-gs-tab--PaddingBlock);
+  --pf-v6-c-tabs__link--PaddingInlineStart: 0;
+  --pf-v6-c-tabs__link--PaddingInlineEnd: 0;
+  --pf-v6-c-tabs__link--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-tabs__link--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-tabs__item--m-current__link--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-tabs__link--BackgroundColor: transparent;
+  --pf-v6-c-tabs__link--hover--BackgroundColor: transparent;
+  --pf-v6-c-tabs__item--m-current__link--BackgroundColor: transparent;
+  --pf-v6-c-tabs__link--hover--BorderColor: transparent;
+  --pf-v6-c-tabs__link--ColumnGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-tabs--link-accent--color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-tabs--link-accent--border-size: var(--pf-t--global--border--width--strong);
+}
+:root .pf-v6-c-card.hcc-gs-card {
+  --pf-v6-c-card--first-child--PaddingBlockStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--child--PaddingInlineStart: calc(var(--pf-t--global--spacer--md) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-card--child--PaddingInlineEnd: calc(var(--pf-t--global--spacer--md) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-card__title--not--last-child--PaddingBlockEnd: calc(var(--pf-t--global--spacer--md) - var(--pf-t--global--spacer--xs));
+  --pf-v6-c-card--c-divider--child--PaddingBlockStart: 0;
+  --pf-v6-c-card__title-text--FontFamily: var(--pf-t--global--font--family--body);
+  --pf-v6-c-card__title-text--FontSize: var(--pf-t--global--font--size--body--lg);
+  --pf-v6-c-card__title-text--FontWeight: var(--pf-t--global--font--weight--body--bold);
+  --pf-v6-c-card__title-text--LineHeight: var(--pf-t--global--font--line-height--body);
+}
+
+:root .hcc-svo .pf-v6-c-table.pfk-kit-table .pf-v6-c-table__thead { --pf-v6-c-table__tr--BorderBlockEndWidth: var(--pf-t--global--border--width--divider--default); }
+
+:root .pf-v6-c-button.hcc-ask-iconbtn, :root .pf-v6-c-menu-toggle.hcc-ask-iconbtn {
+  --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain__icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-button--m-plain--hover__icon--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--m-plain--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-menu-toggle--m-plain--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-menu-toggle--expanded--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+}
+:root .pf-v6-c-button.hcc-ask-send {
+  --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--disabled--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-button--disabled--Color: var(--pf-t--global--icon--color--subtle);
+  --pf-v6-c-button--disabled__icon--Color: var(--pf-t--global--icon--color--subtle);
+}
+:root .pf-v6-c-label.hcc-ask-chip-q {
+  --pf-v6-c-label--m-outline--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-label--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-label--m-compact--PaddingBlockStart: calc(var(--pf-t--global--spacer--xs) + var(--pf-t--global--border--width--regular));
+  --pf-v6-c-label--m-compact--PaddingBlockEnd: calc(var(--pf-t--global--spacer--xs) + var(--pf-t--global--border--width--regular));
+  --pf-v6-c-label--m-compact--PaddingInlineStart: var(--hcc-nav-menu-item--PaddingInline);
+  --pf-v6-c-label--m-compact--PaddingInlineEnd: var(--hcc-nav-menu-item--PaddingInline);
+  --pf-v6-c-label--m-clickable--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+}
+:root .pf-v6-c-label.hcc-ask-chip {
+  --pf-v6-c-label--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-label--BorderColor: transparent;
+  --pf-v6-c-label--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-label--m-compact--PaddingBlockStart: var(--hcc-ask-chip--PaddingBlock);
+  --pf-v6-c-label--m-compact--PaddingBlockEnd: var(--hcc-ask-chip--PaddingBlock);
+  --pf-v6-c-label--m-compact--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-label--m-compact--PaddingInlineEnd: var(--hcc-ask-grip--Gap);
+}
+:root .hcc-ask-chip .pf-v6-c-button {
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button__icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain__icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain--hover__icon--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-plain--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--hover);
+  --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--pill);
+}
+:root .hcc-ask-composer .pf-v6-c-form-control {
+  --pf-v6-c-form-control__textarea--PaddingBlockStart: 0px;
+  --pf-v6-c-form-control__textarea--PaddingBlockEnd: 0px;
+  --pf-v6-c-form-control__textarea--PaddingInlineStart: 0px;
+  --pf-v6-c-form-control__textarea--PaddingInlineEnd: 0px;
+  --pf-v6-c-form-control--textarea--PaddingBlockStart--offset: 0px;
+  --pf-v6-c-form-control--textarea--PaddingBlockEnd--offset: 0px;
+  --pf-v6-c-form-control--textarea--PaddingInlineStart--offset: 0px;
+  --pf-v6-c-form-control--textarea--PaddingInlineEnd--offset: 0px;
+}
+:root .hcc-ask-context.pf-v6-c-label-group {
+  --pf-v6-c-label-group__list--ColumnGap: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-label-group__list--RowGap: var(--pf-t--global--spacer--xs);
+}
+
+:root .pf-v6-c-modal-box.hcc-settings {
+  --pf-v6-c-modal-box--m-md--Width: var(--hcc-settings--Width);
+  --pf-v6-c-modal-box--BorderRadius: var(--hcc-dialog--BorderRadius);
+  --pf-v6-c-modal-box--BorderWidth: var(--pf-t--global--border--width--regular);
+  --pf-v6-c-modal-box--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-title--m-md--LineHeight: var(--pf-t--global--font--line-height--body);
+}
+:root .hcc-settings .pf-v6-c-sidebar.hcc-settings-frame {
+  --pf-v6-c-sidebar--inset: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-sidebar--xl--inset: var(--pf-t--global--spacer--sm);
+}
+:root .hcc-settings .pf-v6-c-tabs.hcc-settings-tabs {
+  --pf-v6-c-tabs__link--BorderRadius: var(--hcc-settings-tab--BorderRadius);
+  --pf-v6-c-tabs__link--ColumnGap: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-tabs__link--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-tabs__link--hover--BackgroundColor: var(--pf-t--global--background--color--primary--hover);
+  --pf-v6-c-tabs__item--m-current__link--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-tabs__link--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-tabs__link--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+}
+:root .pf-v6-c-card.hcc-settings-card {
+  --pf-v6-c-card--BorderRadius: var(--hcc-dialog--BorderRadius);
+  --pf-v6-c-card--m-selectable--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-card--m-as-tile--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-card--m-selectable--hover--BorderColor: var(--pf-t--global--border--color--hover);
+  --pf-v6-c-card--m-selectable--m-selected--BorderColor: var(--pf-t--global--color--brand--default);
+  --pf-v6-c-card__title-text--FontWeight: var(--pf-t--global--font--weight--heading--default);
+}
+:root .pf-v6-c-card.hcc-settings-card.pf-m-selected {
+  --pf-v6-c-card--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-card--m-as-tile--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+}
+
+:root .hcc-settings-tabs .pf-v6-c-tabs__item.pf-m-current {
+  --pf-v6-c-tabs__link--hover--BackgroundColor: var(--pf-t--global--background--color--floating--default);
+}
+:root .hcc-settings-side-foot .pf-v6-c-button.pf-m-link.pf-m-inline {
+  --pf-v6-c-button--m-link--m-inline--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-link--m-inline__icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-link--m-inline--hover--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-link--m-inline--hover__icon--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-link--m-inline--TextDecorationLine: none;
+  --pf-v6-c-button--m-link--m-inline--FontSize: var(--pf-t--global--font--size--body--sm);
+  --pf-v6-c-button--m-link--m-inline--disabled--Color: var(--pf-t--global--text--color--disabled);
+  --pf-v6-c-button--m-link--m-inline--disabled__icon--Color: var(--pf-t--global--text--color--disabled);
+}
+
+@media (min-width: 48rem) {
+  :root:is([data-shell="pf"], [data-shell="masthead"]) .pf-v6-c-page > .pf-v6-c-masthead.hcc-shell-mh {
+    --pf-v6-c-masthead--m-display-inline--GridTemplateColumns: minmax(min-content, calc(var(--pf-v6-c-page--inset) - var(--pf-v6-c-masthead--PaddingInline))) 1fr;
+    --pf-v6-c-masthead--m-display-inline--breakpoint--xl--GridTemplateColumns: var(--pf-v6-c-masthead--m-display-inline--GridTemplateColumns);
+  }
+}
+@media (min-width: 75rem) {
+  :root[data-shell="pf"] .pf-v6-c-page:has(> .pf-v6-c-page__sidebar:not(.pf-m-collapsed)) > .pf-v6-c-masthead.hcc-shell-mh {
+    --pf-v6-c-masthead--m-display-inline--GridTemplateColumns: minmax(min-content, calc(var(--pf-v6-c-page__sidebar--Width) - var(--pf-v6-c-masthead--PaddingInline))) 1fr;
+  }
+}
+
+:root .pf-v6-c-modal-box.hcc-keys-dialog {
+  --pf-v6-c-modal-box--m-md--Width: var(--hcc-keys-dialog--Width);
+  --pf-v6-c-modal-box__title--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-modal-box__title--LineHeight: var(--pf-t--global--font--line-height--body);
+  --pf-v6-c-modal-box__header--body--PaddingBlockStart: var(--pf-t--global--spacer--lg);
+  --pf-v6-c-modal-box__header-main--Gap: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-modal-box__header--Gap: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-modal-box__description--FontSize: var(--pf-t--global--font--size--body--default);
+}
+:root .hcc-keys-dialog .pf-v6-l-grid.pf-m-gutter {
+  --pf-v6-l-grid--m-gutter--GridGap: var(--hcc-keys-dialog--RowGap) var(--pf-t--global--spacer--xl);
+}
+:root .hcc-settings .pf-v6-l-grid.pf-m-gutter {
+  --pf-v6-l-grid--m-gutter--GridGap: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+}
+:root .hcc-keys-dialog .pf-v6-c-description-list.hcc-shortcuts {
+  --pf-v6-c-description-list--RowGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-description-list--m-compact--RowGap: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-description-list__term--FontWeight: var(--pf-t--global--font--weight--body--default);
+}
+:root .hcc-keys-dialog .pf-v6-c-title.pfs-shortcut-title {
+  --pf-v6-c-title--m-md--FontWeight: var(--pf-t--global--font--weight--heading--default);
+}
+@media (min-width: 48rem) {
+
+  :root[data-shell="pf"] .pf-v6-c-page {
+    --pf-v6-c-page__sidebar-body--PaddingInlineStart: var(--pf-t--global--spacer--md);
+    --pf-v6-c-page__sidebar-body--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  }
+}
+
+:root .hcc-ssb .pf-v6-c-button.pf-m-plain.hcc-sb-add {
+  --pf-v6-c-button--m-plain__icon--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain--hover__icon--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-button--m-plain--hover--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+}
+
+:root .pf-v6-c-menu.hcc-cc-menu {
+  --pf-v6-c-menu__item--BorderRadius: var(--pf-t--global--border--radius--small);
+  --pf-v6-c-menu__item--PaddingBlockStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--PaddingBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu__item--PaddingInlineStart: var(--hcc-cc-row--PaddingInline);
+  --pf-v6-c-menu__item--PaddingInlineEnd: var(--hcc-cc-row--PaddingInline);
+  --pf-v6-c-menu--PaddingBlockStart: 0px;
+  --pf-v6-c-menu--PaddingBlockEnd: 0px;
+  --pf-v6-c-menu--PaddingInlineStart: 0px;
+  --pf-v6-c-menu--PaddingInlineEnd: 0px;
+}
+:root .hcc-cc .hcc-cc-input.pf-v6-c-text-input-group {
+  --pf-v6-c-text-input-group__FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-text-input-group__text-input--PaddingInlineStart: 0px;
+}
+:root .pf-v6-c-card.hcc-cc-band {
+  --pf-v6-c-card--m-compact--first-child--PaddingBlockStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--m-compact--child--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--m-compact--child--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-card--m-compact--child--PaddingBlockEnd: var(--pf-t--global--spacer--md);
+}
+:root .pf-v6-c-description-list.hcc-cc-facts {
+  --pf-v6-c-description-list--RowGap: var(--hcc-cc-facts--RowGap);
+  --pf-v6-c-description-list__term--FontSize: var(--pf-t--global--font--size--body--sm);
+  --pf-v6-c-description-list__term--LineHeight: var(--hcc-cc-fact--LineHeight);
+  --pf-v6-c-description-list__description--FontSize: var(--pf-t--global--font--size--body--sm);
+}
+:root .hcc-cc-pv-actions .pf-v6-c-button {
+  --pf-v6-c-button--FontSize: var(--pf-t--global--font--size--body--sm);
+}
+
+:root .pf-v6-c-tooltip {
+  --pf-v6-c-tooltip__content--BackgroundColor: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-tooltip__arrow--BackgroundColor: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-tooltip__content--Color: var(--pf-t--global--text--color--inverse);
+  --pf-v6-c-tooltip__content--PaddingBlockStart: var(--hcc-tip--PaddingBlock);
+  --pf-v6-c-tooltip__content--PaddingBlockEnd: var(--hcc-tip--PaddingBlock);
+  --pf-v6-c-tooltip__content--PaddingInlineStart: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-tooltip__content--PaddingInlineEnd: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-tooltip__arrow--Width: var(--hcc-tip-arrow--Size);
+  --pf-v6-c-tooltip__arrow--Height: var(--hcc-tip-arrow--Size);
+}
+:root .pf-v6-c-tooltip:has(.hcc-tip-row) {
+  --pf-v6-c-tooltip__content--PaddingInlineEnd: var(--hcc-tip--PaddingBlock);
+}
+
+:root .pf-v6-c-alert-group.hcc-toasts .pf-v6-c-alert {
+  --pf-v6-c-alert--BorderWidth: var(--pf-t--global--border--width--regular);
+  --pf-v6-c-alert--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-info--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-success--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-danger--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-warning--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--m-custom--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-alert--PaddingBlockStart: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-alert--PaddingBlockEnd: calc(var(--pf-t--global--spacer--sm) + var(--pf-t--global--spacer--xs));
+  --pf-v6-c-alert--PaddingInlineStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-alert--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-alert__title--FontWeight: var(--pf-t--global--font--weight--heading--default);
+}
+:root .pf-v6-c-alert-group.hcc-toasts .pf-v6-c-alert {
+  --pf-v6-c-alert--m-info__title--Color: var(--pf-t--global--text--color--status--info--default);
+  --pf-v6-c-alert--m-success__title--Color: var(--pf-t--global--text--color--status--success--default);
+  --pf-v6-c-alert--m-danger__title--Color: var(--pf-t--global--text--color--status--danger--default);
+}
+:root .hcc-toasts .pf-v6-c-alert__action-group .pf-v6-c-button.pf-m-link {
+  --pf-v6-c-button--m-link--m-inline--TextDecorationLine: none;
+  --pf-v6-c-button--m-link--m-inline--FontWeight: var(--pf-t--global--font--weight--heading--default);
+}
+:root .hcc-toasts .pf-v6-c-alert__action .pf-v6-c-button.pf-m-plain {
+  --pf-v6-c-button--m-plain--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-button--m-plain__icon--Color: var(--pf-t--global--icon--color--subtle);
+}
+
+@media (max-width: 47.99rem) {
+  :root .pf-v6-c-modal-box.hcc-settings {
+    --pf-v6-c-modal-box--Width: 100vw;
+    --pf-v6-c-modal-box--m-md--Width: 100vw;
+    --pf-v6-c-modal-box--MaxWidth: 100vw;
+    --pf-v6-c-modal-box--MaxHeight: 100dvh;
+    --pf-v6-c-modal-box--BorderRadius: 0;
+    --pf-v6-c-modal-box--BorderWidth: 0;
+  }
+}
+
+:root .hcc-ssb .pf-v6-c-nav.hcc-sb-nav {
+  --pf-v6-c-nav__item__toggle-icon--Rotate: -90deg;
+  --pf-v6-c-nav__item--m-expanded__toggle-icon--Rotate: 0deg;
+  --pf-v6-c-nav__subnav--PaddingInlineStart: var(--hcc-shell-sb-sub--PaddingInlineStart);
+  --pf-v6-c-nav__subnav--PaddingBlockStart: 0;
+  --pf-v6-c-nav__subnav--PaddingBlockEnd: 0;
+  --pf-v6-c-nav__subnav--RowGap: var(--hcc-shell-sb-list--RowGap);
+  --pf-v6-c-nav__toggle--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-nav__toggle--PaddingInlineEnd: 0;
+}
+:root .hcc-ssb .pf-v6-c-nav.hcc-sb-nav .pf-v6-c-nav__subnav {
+  --pf-v6-c-nav__link--PaddingBlockStart: var(--hcc-shell-sb-sub--PaddingBlock);
+  --pf-v6-c-nav__link--PaddingBlockEnd: var(--hcc-shell-sb-sub--PaddingBlock);
+  --pf-v6-c-nav__link--Color: var(--pf-t--global--text--color--subtle);
+  --pf-v6-c-nav__link--hover--Color: var(--pf-t--global--text--color--regular);
+}
+
+:root .hcc-ssb .pf-v6-c-nav.hcc-sb-nav .hcc-ssb-page[data-above] {
+  --pf-v6-c-nav__link--Color: var(--pf-t--global--text--color--regular);
+}
+
+:root .hcc-ssb .pf-v6-c-menu-toggle.hcc-ssb-svc {
+  --pf-v6-c-menu-toggle--m-plain--BackgroundColor: transparent;
+  --pf-v6-c-menu-toggle--m-plain--hover--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--m-plain--expanded--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--m-plain--Color: var(--pf-t--global--text--color--regular);
+  --pf-v6-c-menu-toggle--PaddingBlockStart: 0;
+  --pf-v6-c-menu-toggle--PaddingBlockEnd: 0;
+  --pf-v6-c-menu-toggle--m-plain--PaddingInlineStart: var(--hcc-shell-sb-row--PaddingInline);
+  --pf-v6-c-menu-toggle--m-plain--PaddingInlineEnd: var(--hcc-shell-sb-row--PaddingInline);
+}
+
+:root .hcc-shell-ctx .pf-v6-c-breadcrumb.hcc-crumbs {
+  --pf-v6-c-breadcrumb__item--MarginInlineEnd: var(--hcc-crumb--Gap);
+  --pf-v6-c-breadcrumb__item--FontWeight: var(--pf-t--global--font--weight--body--default);
+  --pf-v6-c-breadcrumb__item-divider--MarginInlineEnd: var(--hcc-crumb--Gap);
+  --pf-v6-c-breadcrumb__item-divider--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-breadcrumb__item-divider--Color: var(--hcc-crumb-slash--Color);
+  --pf-v6-c-breadcrumb__menu-toggle--MarginBlockStart: 0;
+  --pf-v6-c-breadcrumb__menu-toggle--MarginBlockEnd: 0;
+  --pf-v6-c-breadcrumb__menu-toggle--MarginInlineStart: 0;
+  --pf-v6-c-breadcrumb__menu-toggle--MarginInlineEnd: 0;
+}
+:root .hcc-shell-ctx .pf-v6-c-menu-toggle.pf-m-plain.hcc-crumb-switch {
+  --pf-v6-c-menu-toggle--m-plain--BackgroundColor: transparent;
+  --pf-v6-c-menu-toggle--m-plain--hover--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--m-plain--expanded--BackgroundColor: var(--hcc-shell-nav--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--PaddingBlockStart: 0;
+  --pf-v6-c-menu-toggle--PaddingBlockEnd: 0;
+  --pf-v6-c-menu-toggle--m-plain--PaddingInlineStart: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-menu-toggle--m-plain--PaddingInlineEnd: var(--pf-t--global--spacer--sm);
+}
+:root .pf-v6-c-menu.hcc-crumb-list { --pf-v6-c-menu--MinWidth: var(--hcc-crumb-menu--MinWidth); }
+:root .pf-v6-c-button.hcc-iconbtn { --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--pill); }
+
+:root .pf-v6-c-tabs.hcc-ibx-tabs { --pf-v6-c-tabs__item--m-current__link--after--BorderColor: var(--pf-t--global--text--color--regular); }
+:root .pf-v6-c-button.hcc-iconbtn.hcc-iconbtn-round { --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--pill); }
+
+:root:root[data-glass] #main .pf-v6-c-card:is(.pfc-card, .elev-card) { --pf-v6-c-card--BorderColor: color-mix(in srgb, var(--pf-t--color--white) 72%, transparent); }
+:root:root.dark[data-glass] #main .pf-v6-c-card:is(.pfc-card, .elev-card) { --pf-v6-c-card--BorderColor: color-mix(in srgb, var(--pf-t--color--white) 10%, transparent); }
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+  :root:root[data-glass] #main .pf-v6-c-card:is(.pfc-card, .elev-card), :root:root.dark[data-glass] #main .pf-v6-c-card:is(.pfc-card, .elev-card) { --pf-v6-c-card--BorderColor: var(--pf-t--global--border--color--default); }
+}
+
+.pf-v6-c-panel.hcc-peek-panel { --pf-v6-c-panel--m-raised--BoxShadow: var(--elev-lg); --pf-v6-c-panel--m-raised--BorderRadius: 0; --pf-v6-c-panel__header--PaddingBlockStart: 1.25rem; --pf-v6-c-panel__header--PaddingBlockEnd: 1.25rem; --pf-v6-c-panel__header--PaddingInlineStart: 1.25rem; --pf-v6-c-panel__header--PaddingInlineEnd: 1.25rem; --pf-v6-c-panel__main-body--PaddingBlockStart: 1.25rem; --pf-v6-c-panel__main-body--PaddingBlockEnd: 1.25rem; --pf-v6-c-panel__main-body--PaddingInlineStart: 1.25rem; --pf-v6-c-panel__main-body--PaddingInlineEnd: 1.25rem; --pf-v6-c-panel--m-scrollable__main--MaxHeight: none; }
+
+.pf-v6-c-menu-toggle.hcc-mh-pinned { --pf-v6-c-menu-toggle--PaddingBlockStart: var(--pf-t--global--spacer--xs); --pf-v6-c-menu-toggle--PaddingBlockEnd: var(--pf-t--global--spacer--xs); --pf-v6-c-menu-toggle--m-secondary--BorderRadius: var(--pf-t--global--border--radius--pill); --pf-v6-c-menu-toggle--m-secondary--expanded--BorderColor: var(--pf-t--global--border--color--default); --pf-v6-c-menu-toggle--m-secondary--expanded--BorderWidth: var(--pf-t--global--border--width--regular); --pf-v6-c-menu-toggle--m-secondary--hover--BorderColor: var(--pf-t--global--border--color--hover); --pf-v6-c-menu-toggle--m-secondary--hover--BorderWidth: var(--pf-t--global--border--width--regular); --pf-v6-c-menu-toggle--m-secondary--expanded--BackgroundColor: var(--pf-t--global--background--color--secondary--default); --pf-v6-c-menu-toggle--m-secondary--Color: var(--pf-t--global--text--color--regular); --pf-v6-c-menu-toggle--m-secondary--BorderColor: var(--pf-t--global--border--color--default); --pf-v6-c-menu-toggle__icon--Color: var(--pf-t--global--icon--color--regular); --pf-v6-c-menu-toggle--m-secondary--hover--Color: var(--pf-t--global--text--color--regular); --pf-v6-c-menu-toggle--m-secondary--expanded--Color: var(--pf-t--global--text--color--regular); }
+
+:root .pf-v6-c-button.hcc-dash-min {
+  --pf-v6-c-button--BackgroundColor: var(--pf-t--global--background--color--secondary--default);
+  --pf-v6-c-button--hover--BackgroundColor: var(--pf-t--global--background--color--secondary--hover);
+  --pf-v6-c-button--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-button--hover--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-button--BorderWidth: var(--pf-t--global--border--width--regular);
+  --pf-v6-c-button--hover--BorderWidth: var(--pf-t--global--border--width--regular);
+}
+:root .hcc-dash-cell[data-min] .pf-v6-c-card.pfc-card { --pf-v6-c-card--first-child--PaddingBlockStart: 0.75rem; }
+:root .hcc-dash-cell[data-min] .pf-v6-c-card.pfc-card .pfc-card-head { --pf-v6-c-card--child--PaddingBlockEnd: 0.75rem; }
+
+:root .pf-v6-c-page__drawer > .pf-v6-c-drawer { --pf-v6-c-drawer__panel--xl--MinWidth: var(--hcc-notify--Width); --pf-v6-c-drawer__panel--xl--FlexBasis: var(--hcc-notify--Width); }
+
+:root .hcc-notify.pf-v6-c-notification-drawer {
+  --pf-v6-c-notification-drawer--BackgroundColor: var(--pf-v6-c-page__main-container--BackgroundColor);
+  --pf-v6-c-notification-drawer__header--BackgroundColor: transparent;
+  --pf-v6-c-notification-drawer__header--PaddingBlockStart: 0;
+  --pf-v6-c-notification-drawer__header--PaddingBlockEnd: 0;
+  --pf-v6-c-notification-drawer__body--PaddingBlockStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-notification-drawer__list-item--BackgroundColor: transparent;
+  --pf-v6-c-notification-drawer__list-item--m-read--BackgroundColor: transparent;
+  --pf-v6-c-notification-drawer__list-item--BorderWidth: var(--pf-t--global--border--width--box--status--read);
+  --pf-v6-c-notification-drawer__list-item--m-info__list-item--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-notification-drawer__list-item--m-warning__list-item--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-notification-drawer__list-item--m-danger__list-item--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-notification-drawer__list-item--m-success__list-item--BorderColor: var(--pf-t--global--border--color--default);
+  --pf-v6-c-notification-drawer__list-item--m-custom__list-item--BorderColor: var(--pf-t--global--border--color--default);
+}
+:root .hcc-notify .pf-v6-c-notification-drawer__list-item.pf-m-read { --pf-v6-c-notification-drawer__list-item-header-title--FontWeight: var(--pf-t--global--font--weight--body--default); }
+
+:root .hcc-cc-scopes .pf-v6-c-toggle-group { --pf-v6-c-toggle-group__icon--text--MarginInlineStart: 0; }
+
+@media (min-width: 48rem) {
+  :root[data-shell="pf"] .pf-v6-c-page > .pf-v6-c-masthead.hcc-shell-mh { --pf-v6-c-masthead--PaddingInlineEnd: var(--pf-v6-c-page--inset); }
+}
+
+:root .hcc-notify.pf-v6-c-notification-drawer {
+  --pf-v6-c-notification-drawer__body--PaddingBlockStart: 0;
+  --pf-v6-c-notification-drawer__body--PaddingBlockEnd: 0;
+  --pf-v6-c-notification-drawer__list--Gap: 0;
+  --pf-v6-c-notification-drawer__list--PaddingInlineStart: 0;
+  --pf-v6-c-notification-drawer__list--PaddingInlineEnd: 0;
+  --pf-v6-c-notification-drawer__list-item--BorderWidth: 0;
+  --pf-v6-c-notification-drawer__list-item--BorderRadius: 0;
+  --pf-v6-c-notification-drawer__list-item--PaddingBlockStart: var(--pf-t--global--spacer--md);
+  --pf-v6-c-notification-drawer__list-item--PaddingBlockEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-notification-drawer__list-item--PaddingInlineStart: var(--pf-t--global--spacer--lg);
+  --pf-v6-c-notification-drawer__list-item--PaddingInlineEnd: var(--pf-t--global--spacer--md);
+  --pf-v6-c-notification-drawer__list-item--m-hoverable--hover--BackgroundColor: var(--pf-t--global--background--color--primary--hover);
+  --pf-v6-c-notification-drawer__list-item-header--MarginBlockEnd: var(--pf-t--global--spacer--xs);
+  --pf-v6-c-notification-drawer__list-item-description--MarginBlockEnd: var(--pf-t--global--spacer--sm);
+  --pf-v6-c-notification-drawer__list-item-header-title--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-notification-drawer__header-status--FontSize: var(--pf-t--global--font--size--body--default);
+  --pf-v6-c-notification-drawer__header-status--Color: var(--pf-t--global--text--color--subtle);
+}
+
+:root .pf-v6-c-menu-toggle.hcc-scope,
+:root .hcc-shell-mh .pf-v6-c-menu-toggle:is(.hcc-mh-ws, .hcc-mh-place),
+:root:is(.pf-v6-theme-dark, [data-glass], .pf-v6-theme-glass) .hcc-shell-mh .pf-v6-c-menu-toggle:is(.hcc-mh-ws, .hcc-mh-place) {
+  --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--BackgroundColor: transparent;
+  --pf-v6-c-menu-toggle--hover--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--expanded--BackgroundColor: var(--hcc-shell-nav--control--hover--BackgroundColor);
+  --pf-v6-c-menu-toggle--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--hover--BorderWidth: 0;
+  --pf-v6-c-menu-toggle--expanded--BorderWidth: 0;
+}
+:root .hcc-ssb .hcc-sb-ws .pf-v6-c-menu-toggle.hcc-scope { --pf-v6-c-menu-toggle--BackgroundColor: transparent; }
+
+:root .pf-v6-c-menu-toggle.hcc-scope:is(:hover, :focus-visible, .pf-m-expanded),
+:root .hcc-ssb .hcc-sb-ws .pf-v6-c-menu-toggle.hcc-scope:is(:hover, :focus-visible, .pf-m-expanded),
+:root .hcc-shell-mh .pf-v6-c-menu-toggle:is(.hcc-mh-ws, .hcc-mh-place):is(:hover, :focus-visible, .pf-m-expanded),
+:root:is(.pf-v6-theme-dark, [data-glass], .pf-v6-theme-glass) .hcc-shell-mh .pf-v6-c-menu-toggle:is(.hcc-mh-ws, .hcc-mh-place):is(:hover, :focus-visible, .pf-m-expanded) {
+  --pf-v6-c-menu-toggle--BackgroundColor: var(--pf-v6-c-menu-toggle--hover--BackgroundColor);
+}
+
+:root .hcc-ssb .hcc-sb-ws .pf-v6-c-menu-toggle.hcc-scope { --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill); }
+
+:root .pf-v6-c-menu.hcc-ws-menu .pf-v6-c-text-input-group {
+  --pf-v6-c-text-input-group__icon--Color: var(--pf-t--global--icon--color--subtle);
+  --pf-v6-c-text-input-group__icon--FontSize: var(--pf-t--global--icon--size--lg);
+
+  --pf-v6-c-text-input-group__text-input--OutlineOffset: 0;
+}
+
+:root .pf-v6-c-button {
+  --pf-v6-c-button--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-button--m-link--BorderRadius: var(--pf-t--global--border--radius--pill);
+}
+:root .pf-v6-c-menu-toggle {
+  --pf-v6-c-menu-toggle--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--m-plain--BorderRadius: var(--pf-t--global--border--radius--pill);
+  --pf-v6-c-menu-toggle--m-secondary--BorderRadius: var(--pf-t--global--border--radius--pill);
+}

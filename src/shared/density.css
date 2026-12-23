@@ -1,0 +1,9 @@
+[data-density="compact"] #main [data-slot="button"]:not(.pf-v6-c-button):is([data-size="default"], [data-size="icon"]),
+[data-density="compact"] #main [data-slot="select-trigger"][data-size="default"],
+[data-density="compact"] #main :is([data-slot="input"], [data-slot="input-group"]) { height: var(--d-control); }
+[data-density="compact"] #main [data-slot="button"]:not(.pf-v6-c-button)[data-size="icon"] { width: var(--d-control); }
+[data-density="compact"] #main [data-slot="button"]:not(.pf-v6-c-button):is([data-size="lg"], [data-size="icon-lg"]) { height: var(--d-control-lg); }
+[data-density="compact"] #main [data-slot="button"]:not(.pf-v6-c-button)[data-size="icon-lg"] { width: var(--d-control-lg); }
+[data-density="compact"] #main [data-slot="button"]:not(.pf-v6-c-button):is([data-size="sm"], [data-size="icon-sm"]),
+[data-density="compact"] #main [data-slot="select-trigger"][data-size="sm"] { height: var(--d-control-sm); }
+[data-density="compact"] #main [data-slot="button"]:not(.pf-v6-c-button)[data-size="icon-sm"] { width: var(--d-control-sm); }

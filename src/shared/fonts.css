@@ -1,0 +1,7 @@
+@layer base {
+
+  body { font-weight: var(--ui-weight, 400); }
+  code, samp, pre { font-family: var(--font-mono); }
+}
+
+:where(h1[data-panel-title]) { font-family: var(--font-sans); }

@@ -1,0 +1,49 @@
+@scope (:root) to ([class*="pf-v6-c-"]:not([class*="pf-v6-c-page"], [class*="pf-v6-c-drawer"], [class*="pf-v6-c-card"], [class*="pf-v6-c-table"]), [class*="pfk-"]) {
+
+:where(
+  .frame, .panel, .pop, .menu, .card,
+  [data-slot="card"], [role="dialog"], [role="menu"], [role="listbox"],
+  :is(div, section, article, aside, ul, ol, li, a, label, form, details, figure):is(.rounded-lg, .rounded-xl, .rounded-2xl, .rounded-3xl)
+):where(:not([role="menuitem"], [role="option"], [role="tab"], [role="radio"], [data-slot]:not([data-slot="card"]), [data-keep-radius])) {
+  border-radius: 1rem;
+}
+
+:where(
+  button, [role="button"], select, textarea,
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"]),
+  [role="tab"], [role="radio"], [role="radiogroup"],
+  [data-slot="badge"], [data-slot="input-group"], [data-slot="search-field-group"],
+  [data-slot="tabs-list"], [data-slot="toggle-group"], [data-slot="button-group"],
+  [data-slot="progress"], [data-slot="progress-indicator"], [data-slot="skeleton"],
+  .btn, .field,
+  span:is(.rounded-md, .rounded-lg, .rounded-xl),
+  :is(div, a, label, li, code):is(.rounded-md)
+):where(:not(
+  [role="checkbox"], [role="switch"], [role="row"], [role="gridcell"],
+  [role="menuitem"], [role="menuitemradio"], [role="menuitemcheckbox"], [role="option"],
+  [data-slot="sidebar-menu-button"], [data-slot="sidebar-menu-sub-button"],
+  [role="tab"][class*="border-b"], .tabs__tab,
+  button.h-full,
+  button.transition-opacity,
+  [data-keep-radius]
+)) {
+  border-radius: 1rem;
+}
+
+:where(
+  [data-slot="sidebar-menu-button"], [data-slot="sidebar-menu-sub-button"],
+  [role="tooltip"], .tip
+):where(:not([data-keep-radius])) {
+  border-radius: 0.875rem;
+}
+
+:where(
+  [role="menuitem"], [role="menuitemradio"], [role="menuitemcheckbox"], [role="option"], [cmdk-item], .menu-item
+):where(:not([data-keep-radius])) {
+  border-radius: var(--corner-item, 0.5rem);
+}
+
+:where(kbd, .kbd, [data-slot="kbd"]) { border-radius: 0.625rem; }
+:where([role="checkbox"], input[type="checkbox"]) { border-radius: 5px; }
+
+}

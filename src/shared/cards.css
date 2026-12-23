@@ -1,0 +1,27 @@
+.elev-card {
+  border: 1px solid var(--pf-t--global--border--color--default);
+  border-radius: var(--corner-surface);
+  background-color: var(--pf-t--global--background--color--primary--default);
+  box-shadow: var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+
+  &:is(a, button, [class*="hover:bg-"], [class*="hover:border-"]):hover { border-color: var(--pf-t--global--border--color--control--default); }
+
+  & .elev-card, &[data-list-card] { border: 1px solid var(--pf-t--global--border--color--default); border-radius: var(--corner-float); }
+
+  & > .panel { border-radius: 0; }
+}
+
+:is(.icon-tile, .card-icon) {
+  display: grid; place-items: center; flex-shrink: 0;
+  width: 1.25rem; height: 1.25rem;
+  border: 0; border-radius: 0; background: none;
+  color: var(--pf-t--global--text--color--subtle);
+
+  & svg { width: 1.25rem; height: 1.25rem; stroke-width: 1.25; }
+  &:not(.card-logo) svg { color: inherit; }
+
+  &:not(.card-logo):has(+ * > :nth-child(2)) { margin-bottom: 1rem; }
+}
+:has(> :is(.icon-tile, .card-icon)) { column-gap: 0.5rem; }
+
+.bg-quiet { background-color: var(--hcc-quiet); }

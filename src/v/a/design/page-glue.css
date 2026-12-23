@@ -1,0 +1,8 @@
+@layer utilities {
+  .frame { border-radius: var(--radius-xl); border: 1px solid var(--border); background: var(--card); overflow: hidden; }
+  .frame > .panel, .frame > .card-body > .panel { border: 0; border-top: 1px solid var(--border); border-radius: 0; box-shadow: none; background: transparent; }
+  .panel { border-radius: var(--radius-lg); border: 1px solid var(--border); background: var(--background); box-shadow: var(--elev-xs); }
+  .dark .panel { box-shadow: none; }
+  .frame-link { display: flex; align-items: center; min-height: 2.75rem; padding: 0 1.25rem; border-top: 1px solid var(--border); }
+  .eyebrow { font-size: 0.75rem; line-height: 1rem; font-weight: 500; color: var(--muted-foreground); }
+}

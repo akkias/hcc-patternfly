@@ -1,0 +1,171 @@
+"use client";
+
+import type { ComponentProps, ComponentType } from "react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ArrowDown as LArrowDown, ArrowLeft as LArrowLeft, ArrowRight as LArrowRight, ArrowUp as LArrowUp, ArrowUpRight as LArrowUpRight, Bell as LBell, BookOpen as LBookOpen, Check as LCheck, ChevronDown as LChevronDown, ChevronLeft as LChevronLeft, ChevronRight as LChevronRight, ChevronUp as LChevronUp, ChevronsUpDown as LChevronsUpDown, CircleAlert as LCircleAlert, CircleCheck as LCircleCheck, CircleQuestionMark as LCircleQuestionMark, Clock as LClock, Download as LDownload, ExternalLink as LExternalLink, History as LHistory, House as LHouse, Info as LInfo, Keyboard as LKeyboard, Layers as LLayers, LayoutGrid as LLayoutGrid, LocateFixed as LLocateFixed, LogOut as LLogOut, Monitor as LMonitor, Moon as LMoon, Ellipsis as LEllipsis, PanelLeft as LPanelLeft, RotateCcw as LRotateCcw, Search as LSearch, Settings as LSettings, Sparkles as LSparkles, Star as LStar, Sun as LSun, TriangleAlert as LTriangleAlert, User as LUser, X as LX, Zap as LZap, Activity as LActivity, Box as LBox, Calendar as LCalendar, ChartColumn as LChartColumn, Code as LCode, Cpu as LCpu, Database as LDatabase, FileText as LFileText, KeyRound as LKeyRound, Network as LNetwork, NotebookText as LNotebookText, Package as LPackage, Radio as LRadio, Server as LServer, Shield as LShield, CalendarClock as LCalendarClock, BadgeCheck as LBadgeCheck, Bug as LBug, ShieldAlert as LShieldAlert, Users as LUsers, Wallet as LWallet, Wrench as LWrench, Pin as LPin, PinOff as LPinOff, Funnel as LFunnel, Terminal as LTerminal, Play as LPlay, Pause as LPause, RefreshCw as LRefreshCw, Link as LLink, Copy as LCopy, Plus as LPlus, Minus as LMinus, Mail as LMail, Archive as LArchive, Timer as LTimer, Eye as LEye, MessageSquare as LMessageSquare, Send as LSend, Lock as LLock, LayoutDashboard as LLayoutDashboard, ShieldCheck as LShieldCheck, ListChecks as LListChecks, Menu as LMenu, Maximize2 as LMaximize2, CheckCheck as LCheckCheck, Hourglass as LHourglass, Trash2 as LTrash2, AlarmClock as LAlarmClock, BellDot as LBellDot, Globe as LGlobe, Building2 as LBuilding2, Lightbulb as LLightbulb, WandSparkles as LWandSparkles, Grip as LGrip, ClipboardList as LClipboardList, TrendingUp as LTrendingUp, FileSearch as LFileSearch, CalendarCheck as LCalendarCheck, PanelLeftOpen as LPanelLeftOpen, PanelLeftClose as LPanelLeftClose, List as LList, Rocket as LRocket, Circle as LCircle, ALargeSmall as LALargeSmall, AtSign as LAtSign, Hash as LHash, Image as LImage, Music2 as LMusic2, Paperclip as LPaperclip, Video as LVideo, CornerDownLeft as LCornerDownLeft, Square as LSquare, Reply as LReply, Route as LRoute, CircleUser as LCircleUser, Inbox as LInbox, Repeat as LRepeat, UsersRound as LUsersRound, ChevronsRight as LChevronsRight, CircleX as LCircleX, Palette as LPalette, LoaderCircle as LLoaderCircle, Pencil as LPencil } from "lucide-react";
+import { iconPack } from "./icon-packs";
+import { useIconSet } from "./icon-set";
+
+type P = ComponentProps<"svg">;
+export type IconType = ComponentType<P>;
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type Any = ComponentType<any>;
+
+function make(name: string, Lucide: Any, { solid: on = false, fill = false }: { solid?: boolean; fill?: boolean } = {}): IconType {
+  return function Icon({ className: cls, ...rest }: P) {
+    const set = useIconSet();
+    const className = fill ? [cls, "**:fill-current"].filter(Boolean).join(" ") : cls;
+    const pack = iconPack(set);
+    const I = pack?.icons[name];
+    if (I) {
+      if (set === "tabler") return <I stroke={on ? 2.75 : 2} className={className} {...rest} />;
+      if (set === "phosphor") return <I size={24} weight={fill ? "fill" : on ? "bold" : "regular"} className={fill ? cls : className} {...rest} />;
+      if (set === "hugeicons") {
+        const Animated = on ? undefined : pack?.animated?.[name];
+        if (Animated) return <Animated className={className} {...rest} />;
+        return <HugeiconsIcon icon={I} strokeWidth={on ? 2.25 : 1.5} className={className} {...(rest as object)} />;
+      }
+      if (set === "central" || set === "patternfly") return <I className={className} {...rest} />;
+      if (set === "iconoir") return <I width={24} height={24} strokeWidth={on ? 2.25 : 1.5} className={className} {...rest} />;
+      return <I strokeWidth={on ? 2.75 : 2} className={className} {...rest} />;
+    }
+    return <Lucide strokeWidth={on ? 2.75 : 2} className={className} {...rest} />;
+  };
+}
+
+export const ArrowDown = make("ArrowDown", LArrowDown);
+export const ArrowLeft = make("ArrowLeft", LArrowLeft);
+export const ArrowRight = make("ArrowRight", LArrowRight);
+export const ArrowUp = make("ArrowUp", LArrowUp);
+export const ArrowUpRight = make("ArrowUpRight", LArrowUpRight);
+export const Bell = make("Bell", LBell);
+export const BookOpen = make("BookOpen", LBookOpen);
+export const Check = make("Check", LCheck);
+export const ChevronDown = make("ChevronDown", LChevronDown);
+export const ChevronLeft = make("ChevronLeft", LChevronLeft);
+export const ChevronRight = make("ChevronRight", LChevronRight);
+export const ChevronUp = make("ChevronUp", LChevronUp);
+export const ChevronsUpDown = make("ChevronsUpDown", LChevronsUpDown);
+export const CircleAlert = make("CircleAlert", LCircleAlert);
+export const CircleCheck = make("CircleCheck", LCircleCheck);
+export const CircleHelp = make("CircleHelp", LCircleQuestionMark);
+export const Clock = make("Clock", LClock);
+export const Download = make("Download", LDownload);
+export const ExternalLink = make("ExternalLink", LExternalLink);
+export const History = make("History", LHistory);
+export const House = make("House", LHouse);
+export const Info = make("Info", LInfo);
+export const Keyboard = make("Keyboard", LKeyboard);
+export const Layers = make("Layers", LLayers);
+export const LayoutGrid = make("LayoutGrid", LLayoutGrid);
+export const LocateFixed = make("LocateFixed", LLocateFixed);
+export const LogOut = make("LogOut", LLogOut);
+export const Monitor = make("Monitor", LMonitor);
+export const Moon = make("Moon", LMoon);
+export const MoreHoriz = make("MoreHoriz", LEllipsis);
+export const PanelLeftIcon = make("PanelLeftIcon", LPanelLeft);
+export const RotateCcw = make("RotateCcw", LRotateCcw);
+export const Search = make("Search", LSearch);
+export const Settings = make("Settings", LSettings);
+export const Sparkles = make("Sparkles", LSparkles);
+export const Star = make("Star", LStar);
+export const Sun = make("Sun", LSun);
+export const TriangleAlert = make("TriangleAlert", LTriangleAlert);
+export const User = make("User", LUser);
+export const X = make("X", LX);
+export const Zap = make("Zap", LZap);
+export const Activity = make("Activity", LActivity);
+export const Box = make("Box", LBox);
+export const Calendar = make("Calendar", LCalendar);
+export const ChartColumn = make("ChartColumn", LChartColumn);
+export const Code = make("Code", LCode);
+export const Cpu = make("Cpu", LCpu);
+export const Database = make("Database", LDatabase);
+export const FileText = make("FileText", LFileText);
+export const KeyRound = make("KeyRound", LKeyRound);
+export const Network = make("Network", LNetwork);
+export const NotebookText = make("NotebookText", LNotebookText);
+export const Package = make("Package", LPackage);
+export const Radio = make("Radio", LRadio);
+export const Server = make("Server", LServer);
+export const Shield = make("Shield", LShield);
+export const CalendarClock = make("CalendarClock", LCalendarClock);
+export const BadgeCheck = make("BadgeCheck", LBadgeCheck);
+export const Bug = make("Bug", LBug);
+export const ShieldAlert = make("ShieldAlert", LShieldAlert);
+export const Users = make("Users", LUsers);
+export const Wallet = make("Wallet", LWallet);
+export const Wrench = make("Wrench", LWrench);
+export const Pin = make("Pin", LPin);
+export const PinSlash = make("PinSlash", LPinOff);
+export const Filter = make("Filter", LFunnel);
+export const Terminal = make("Terminal", LTerminal);
+export const Play = make("Play", LPlay);
+export const Pause = make("Pause", LPause);
+export const Refresh = make("Refresh", LRefreshCw);
+export const LinkIcon = make("LinkIcon", LLink);
+export const Copy = make("Copy", LCopy);
+export const Plus = make("Plus", LPlus);
+export const Minus = make("Minus", LMinus);
+export const Mail = make("Mail", LMail);
+export const Archive = make("Archive", LArchive);
+export const Timer = make("Timer", LTimer);
+export const Eye = make("Eye", LEye);
+export const ChatBubble = make("ChatBubble", LMessageSquare);
+export const SendDiagonal = make("SendDiagonal", LSend);
+export const Lock = make("Lock", LLock);
+export const Dashboard = make("Dashboard", LLayoutDashboard);
+export const ShieldCheck = make("ShieldCheck", LShieldCheck);
+export const TaskList = make("TaskList", LListChecks);
+export const Menu = make("Menu", LMenu);
+export const Expand = make("Expand", LMaximize2);
+export const DoubleCheck = make("DoubleCheck", LCheckCheck);
+export const Hourglass = make("Hourglass", LHourglass);
+export const Trash = make("Trash", LTrash2);
+export const Alarm = make("Alarm", LAlarmClock);
+export const BellNotification = make("BellNotification", LBellDot);
+export const Globe = make("Globe", LGlobe);
+export const Building = make("Building", LBuilding2);
+export const LightBulb = make("LightBulb", LLightbulb);
+export const MagicWand = make("MagicWand", LWandSparkles);
+export const DotsGrid3x3 = make("DotsGrid3x3", LGrip);
+export const Reports = make("Reports", LClipboardList);
+export const GraphUp = make("GraphUp", LTrendingUp);
+export const PageSearch = make("PageSearch", LFileSearch);
+export const CalendarCheck = make("CalendarCheck", LCalendarCheck);
+export const SidebarExpand = make("SidebarExpand", LPanelLeftOpen);
+export const SidebarCollapse = make("SidebarCollapse", LPanelLeftClose);
+export const List = make("List", LList);
+export const Rocket = make("Rocket", LRocket);
+export const Circle = make("Circle", LCircle);
+export const TextSize = make("TextSize", LALargeSmall);
+export const AtSign = make("AtSign", LAtSign);
+export const Hashtag = make("Hashtag", LHash);
+export const MediaImage = make("MediaImage", LImage);
+export const Music2Icon = make("Music2Icon", LMusic2);
+export const PaperclipIcon = make("PaperclipIcon", LPaperclip);
+export const VideoIcon = make("VideoIcon", LVideo);
+export const CornerDownLeftIcon = make("CornerDownLeftIcon", LCornerDownLeft);
+export const Square = make("Square", LSquare);
+export const Reply = make("Reply", LReply);
+export const PathArrow = make("PathArrow", LRoute);
+export const ProfileCircle = make("ProfileCircle", LCircleUser);
+export const MailIn = make("MailIn", LInbox);
+export const Repeat = make("Repeat", LRepeat);
+export const Community = make("Community", LUsersRound);
+export const FastArrowRight = make("FastArrowRight", LChevronsRight);
+export const XmarkCircle = make("XmarkCircle", LCircleX);
+export const Palette = make("Palette", LPalette);
+export const Pencil = make("Pencil", LPencil);
+export const Loader2Icon = make("Loader2Icon", LLoaderCircle);
+
+export const StarSolid = make("StarSolid", LStar, { solid: true, fill: true });
+export const PinSolid = make("PinSolid", LPin, { solid: true, fill: true });
+export const PlaySolid = make("PlaySolid", LPlay, { solid: true });
+export const CheckCircleSolid = make("CheckCircleSolid", LCircleCheck, { solid: true });
+export const WarningCircleSolid = make("WarningCircleSolid", LCircleAlert, { solid: true });
+export const WarningTriangleSolid = make("WarningTriangleSolid", LTriangleAlert, { solid: true });
+
+export {
+  ArrowDown as ArrowDownIcon, ArrowLeft as ArrowLeftIcon, Check as CheckIcon, ChevronDown as ChevronDownIcon, ChevronLeft as ChevronLeftIcon, ChevronRight as ChevronRightIcon, ChevronUp as ChevronUpIcon, Download as DownloadIcon, MoreHoriz as MoreHorizontalIcon, Search as SearchIcon, X as XIcon, FileText as FileTextIcon, Plus as PlusIcon, Globe as GlobeIcon, MediaImage as ImageIcon, Square as SquareIcon, CircleCheck as CheckCircle, TriangleAlert as WarningTriangle,
+};

@@ -1,0 +1,84 @@
+@import "tailwindcss" source(none);
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@import "../v/a/design/motion.css";
+@import "../v/a/design/page-glue.css";
+@import "../shared/fonts.css";
+
+@import "../shared/pf-shadcn.css";
+@import "../shared/rounded.css";
+@import "../shared/type.css";
+@import "../shared/labels.css";
+@import "../shared/cards.css";
+@import "../shared/surfaces.css";
+@import "../shared/card-rows.css";
+@import "../shared/density.css";
+@import "../shared/transitions.css";
+@import "../shared/alert-tint.css";
+@import "../shared/dark.css";
+
+@import "../shared/controls.css";
+
+@import "../shared/audit-tokens.css";
+
+@import "../shared/pf/pf-overrides.css";
+@import "../shared/pf/tokens.css";
+@source "./";
+@source "../v/a";
+@source "../shared";
+
+@custom-variant dark (&:is(.dark *));
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas text-foreground text-sm antialiased;
+  }
+
+  h1 {
+    @apply font-heading;
+    text-wrap: balance;
+  }
+  h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+  code, kbd, samp, .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer utilities {
+
+  .frame { min-width: 0; }
+
+  .ident { font-family: var(--font-mono); }
+  .name { font-variant-numeric: tabular-nums; }
+
+  .eyebrow { font-size: var(--text-xs); line-height: 1rem; font-weight: 500; color: var(--muted-foreground); }
+  .num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+}
+
+.ident, code, kbd, samp, .font-mono { font-variant-numeric: tabular-nums; }
+
+@keyframes notif-fresh {
+  from { background-color: var(--pf-t--global--color--brand--subtle--default); }
+  to { background-color: transparent; }
+}
+.notif-fresh { animation: notif-fresh 4s var(--ease-out) both; }
+@media (prefers-reduced-motion: reduce) {
+  .notif-fresh { animation: none; background-color: var(--pf-t--global--color--brand--subtle--default); }
+}
+
+[data-sb="rail"] [data-sb-label], [data-sb="rail"] [data-sb-trail] { display: none; }
+
+:root:not(.dark):not([data-material]) #main { background-color: var(--pf-t--global--background--color--secondary--default); }

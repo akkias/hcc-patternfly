@@ -1,0 +1,67 @@
+:where(h1#page-title:not([data-panel-title]), h1[data-skel-title]) { font-size: 1.5rem; line-height: 2rem; font-weight: 600; }
+.numeral { font-size: 2.25rem; line-height: 2.5rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+.numeral-sm { font-size: 1.5rem; line-height: 2rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+main :is(h2, h1[data-panel-title], .icon-tile + * > .font-semibold:first-child, .icon-tile + * > :first-child > .font-semibold:first-child, .icon-tile + .font-semibold) { font-size: 1rem; line-height: 1.5rem; }
+.section-title { font-size: 1rem; line-height: 1.5rem; font-weight: 600; }
+
+[data-list-card] [data-table-box] { border: 0; border-radius: 0; }
+[data-list-card] nav[aria-label="Pagination"] { border-top: 1px solid var(--border, var(--line)); padding: 0.5rem 1rem; }
+[data-list-card] th:first-child, [data-list-card] td:first-child { padding-left: 1rem; }
+[data-list-card] th:last-child, [data-list-card] td:last-child { padding-right: 1rem; }
+[data-list-card] [data-table-box] { margin-inline: 0; }
+[data-list-card] [data-list-toolbar] { box-sizing: content-box; padding: 0.75rem 1rem; border-bottom: 1px solid var(--border, var(--line)); }
+[data-list-card] :has(> [data-list-toolbar]) { gap: 0; }
+[data-list-card] th { font-size: 0.75rem; line-height: 1rem; font-weight: 500; color: var(--muted-foreground, var(--muted)); text-transform: none; letter-spacing: 0; }
+[data-list-card] td { padding-block: 0.75rem; }
+[data-list-card] .grid-table td { height: auto; }
+[data-list-card] > .grid:not(ul) { gap: 0; }
+
+.ai-ask {
+  position: relative;
+  isolation: isolate;
+  border-radius: 9999px !important;
+  background-image: linear-gradient(120deg, color-mix(in oklab, var(--ai-a) 22%, transparent), color-mix(in oklab, var(--ai-b) 16%, transparent) 55%, color-mix(in oklab, var(--ai-c) 22%, transparent));
+  transition: box-shadow var(--hover-dur) var(--hover-ease), background-color var(--hover-dur) var(--hover-ease);
+}
+.ai-ask::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(120deg, var(--pf-t--global--border--color--nonstatus--purple--clicked), var(--pf-t--global--border--color--nonstatus--blue--clicked) 55%, var(--pf-t--global--border--color--nonstatus--teal--clicked));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.ai-ask svg { color: var(--pf-t--global--text--color--status--info--default); }
+.dark .ai-ask svg { color: var(--pf-t--global--text--color--status--info--default); }
+.ai-ask:hover { box-shadow: 0 0 0 3px color-mix(in oklab, var(--ai-a) 35%, transparent); }
+
+.ai-act svg { color: var(--pf-t--global--text--color--status--info--default); }
+.dark .ai-act svg { color: var(--pf-t--global--text--color--status--info--default); }
+.ai-fill { background-color: var(--pf-t--global--color--status--info--default); border-color: transparent; color: var(--pf-t--global--text--color--on-brand--default); }
+.ai-fill:hover { background-color: var(--pf-t--global--color--status--info--hover); }
+.ai-fill svg { color: inherit; }
+.dark .ai-fill { background-color: var(--pf-t--global--color--status--info--default); }
+.dark .ai-fill:hover { background-color: var(--pf-t--global--color--status--info--hover); }
+.ai-ask[aria-pressed="true"] { background-image: linear-gradient(120deg, color-mix(in oklab, var(--ai-a) 45%, transparent), color-mix(in oklab, var(--ai-b) 35%, transparent) 55%, color-mix(in oklab, var(--ai-c) 45%, transparent)); }
+
+.mark-due { color: var(--hcc-sev-important); }
+.tone-due { color: var(--pf-t--color--orange--60); }
+.dark .tone-due { color: var(--pf-t--global--color--nonstatus--orange--default); }
+.mark-info { color: var(--pf-t--global--color--brand--default); }
+.mark-moderate { color: var(--hcc-sev-moderate); }
+.lbl[data-tone="new"] {
+  background: var(--pf-t--global--color--brand--subtle--default);
+  border-color: var(--pf-t--global--border--color--brand--subtle--default);
+  color: var(--pf-t--global--text--color--brand--default);
+}
+.lbl.lbl[data-tone="new"]::before { content: none; }
+
+.sev-critical { color: var(--hcc-sev-critical); }
+.sev-important { color: var(--hcc-sev-important); }
+.sev-moderate { color: var(--hcc-sev-moderate); }
+.sev-low { color: var(--hcc-sev-low); }

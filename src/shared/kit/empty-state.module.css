@@ -1,0 +1,9 @@
+.root { composes: base from "./base.module.css"; position: relative; }
+.now, .old { display: flex; flex-direction: column; align-items: center; min-width: 0; max-width: 100%; }
+.now[data-swap] { animation: empty-in var(--kit-dur-standard) var(--kit-ease-enter); }
+
+.old { position: absolute; inset-inline: 0; top: 3rem; pointer-events: none; animation: empty-out var(--kit-dur-exit) var(--kit-ease-exit) forwards; }
+.actions { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+@keyframes empty-in { from { opacity: 0; } }
+@keyframes empty-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .now[data-swap] { animation: none; } .old { display: none; } }

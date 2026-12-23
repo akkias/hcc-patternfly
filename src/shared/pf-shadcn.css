@@ -1,0 +1,11 @@
+[data-slot="dialog-overlay"], [data-slot="sheet-overlay"], [data-slot="drawer-overlay"], [data-slot="alert-dialog-overlay"] {
+  background-color: var(--pf-t--global--background--color--backdrop--default) !important;
+}
+
+:is([data-slot="checkbox"], [data-slot="switch"], [data-slot="radio-group-item"]):is([data-state="unchecked"], [data-state="indeterminate"]):not(:focus-visible, [aria-invalid="true"]),
+input[type="checkbox"].peer:not(:checked) + span {
+  border-color: var(--pf-t--global--border--color--control--default);
+}
+
+:focus-visible { outline-color: var(--ring); }
+[data-slot="button"][data-variant="destructive"]:focus-visible { border-color: var(--destructive); }

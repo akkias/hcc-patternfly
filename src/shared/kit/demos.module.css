@@ -1,0 +1,6 @@
+.stack { composes: base from "./base.module.css"; display: flex; flex-direction: column; gap: 0.75rem; width: 100%; }
+.muted { margin: 0; font-size: 0.875rem; color: var(--kit-text-muted); }
+.ghost { composes: base from "./base.module.css"; display: inline-flex; align-items: center; gap: 0.375rem; height: 2rem; padding: 0 0.75rem; border: 1px solid var(--kit-border); border-radius: var(--radius-button); background: var(--kit-surface); font: inherit; font-size: 0.875rem; font-weight: 500; cursor: pointer;
+  & svg { width: 1rem; height: 1rem; color: var(--kit-text-muted); }
+  &:hover { border-color: var(--kit-border-strong); }
+  &:focus-visible { outline: var(--focus-ring); outline-offset: var(--focus-ring-offset); } }

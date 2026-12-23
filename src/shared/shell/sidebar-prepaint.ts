@@ -1,0 +1,1 @@
+export const SIDEBAR_PREPAINT = `(function(){try{var s=JSON.parse(localStorage.getItem("hcc-pf-shell.v1")||"{}"),h=document.documentElement;h.setAttribute("data-hcc-sb",s.folded?"rail":"full");if(typeof s.width==="number")h.style.setProperty("--hcc-shell-sb--Width",Math.min(400,Math.max(224,s.width))+"px")}catch(e){}})()`;

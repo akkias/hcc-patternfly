@@ -1,0 +1,19 @@
+.corners { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1rem; width: 100%; font-size: 0.875rem; line-height: 1.25rem; }
+.corner { display: grid; gap: 0.25rem; & code { font-size: 0.75rem; } }
+.swatch { display: grid; place-items: center; height: 5rem; border: 1px solid var(--pf-t--global--border--color--default); background: var(--pf-t--global--background--color--primary--default); font-weight: 500; }
+.muted { color: var(--pf-t--global--text--color--subtle); }
+.nest { grid-column: span 2; padding: 0.5rem; border: 1px solid var(--pf-t--global--border--color--default); border-radius: var(--corner-surface); background: var(--pf-t--global--background--color--primary--default); }
+.nestIn { display: grid; place-items: center; height: 4rem; border-radius: calc(var(--corner-surface) - 0.5rem); background: var(--pf-t--global--background--color--secondary--default); &[data-wrong] { border-radius: var(--corner-surface); color: var(--pf-t--global--text--color--subtle); } }
+.motion { display: grid; gap: 0.75rem; width: 100%; max-width: 44rem; font-size: 0.875rem; }
+.track { display: grid; grid-template-columns: 9rem minmax(0, 1fr) 10rem; align-items: center; gap: 1rem; & b { font-weight: 500; } }
+
+.lane { display: block; height: 0.875rem; margin-right: 0.875rem; transition-property: transform; background: none; }
+.track { position: relative; }
+.dot { display: block; width: 0.875rem; height: 0.875rem; border-radius: 999px; background: var(--pf-t--global--color--brand--default); }
+.motion[data-go] .lane { transform: translateX(calc(100% - 0.875rem)); }
+.n { font-weight: 400; font-variant-numeric: tabular-nums; color: var(--pf-t--global--text--color--subtle); }
+@media (prefers-reduced-motion: reduce) { .lane { transition: none; } }
+.stackTight { display: grid; gap: var(--pf-t--global--spacer--sm); justify-items: start; }
+.typeScale { display: grid; gap: var(--pf-t--global--spacer--md); width: 100%; }
+.typeRow { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--pf-t--global--spacer--sm) var(--pf-t--global--spacer--lg); }
+.typeRow > .muted { font-size: var(--pf-t--global--font--size--body--sm); }

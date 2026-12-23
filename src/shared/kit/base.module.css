@@ -1,0 +1,27 @@
+.base {
+  --kit-dur-instant: var(--motion-instant, 100ms);
+  --kit-dur-fast: var(--motion-fast, 150ms);
+  --kit-dur-exit: var(--motion-exit, 140ms);
+  --kit-dur-standard: var(--motion-standard, 200ms);
+  --kit-dur-considered: var(--motion-considered, 360ms);
+  --kit-ease-enter: var(--motion-ease-enter, cubic-bezier(0.16, 1, 0.3, 1));
+  --kit-ease-standard: var(--motion-ease, cubic-bezier(0.22, 1, 0.36, 1));
+  --kit-ease-exit: var(--motion-ease-exit, cubic-bezier(0.7, 0, 0.84, 0));
+  --kit-stagger: 35ms;
+
+  --kit-corner-outer: var(--corner-float, 1rem);
+  --kit-corner-control: var(--radius-lg, 0.5rem);
+  --kit-border: var(--pf-t--global--border--color--default);
+  --kit-border-strong: var(--pf-t--global--border--color--hover);
+  --kit-surface: var(--pf-t--global--background--color--primary--default);
+  --kit-surface-hover: var(--pf-t--global--background--color--primary--hover);
+  --kit-well: var(--pf-t--global--background--color--secondary--default);
+  --kit-text: var(--pf-t--global--text--color--regular);
+  --kit-text-muted: var(--pf-t--global--text--color--subtle);
+  --kit-focus: var(--pf-t--global--color--brand--default);
+  --kit-shadow-raised: var(--hcc-elev-sm);
+  --kit-shadow-float: var(--hcc-elev-md);
+
+  font-family: var(--font-sans);
+  color: var(--kit-text);
+}

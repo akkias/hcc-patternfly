@@ -1,0 +1,107 @@
+@scope (:root) to ([class*="pf-v6-c-"]:not([class*="pf-v6-c-page"], [class*="pf-v6-c-drawer"], [class*="pf-v6-c-card"], [class*="pf-v6-c-table"]), [class*="pfk-"]) {
+
+:where(button, [role="button"], .btn):where(:not(
+  [role="tab"], [role="radio"], [role="checkbox"], [role="switch"], [role="row"], [role="gridcell"], [role="combobox"],
+  [role="menuitem"], [role="menuitemradio"], [role="menuitemcheckbox"], [role="option"], [cmdk-item],
+  [data-slot="sidebar-menu-button"], [data-slot="sidebar-menu-sub-button"], [data-slot="select-trigger"],
+  [data-slot="tabs-trigger"], [data-slot="accordion-trigger"], [data-slot="collapsible-trigger"],
+  .elev-card, .cs-row, .cs-scope, .cs-profile, .cs-item,
+  button.h-full, button.size-3\.5,
+  [data-keep-radius]
+)) {
+  border-radius: var(--radius-button);
+}
+
+[data-slot="button"], [data-slot="toggle"], [data-slot="toggle-group"], [data-slot="button-group"],
+[data-seg], .cc-btn, .cc-icon, .cc-seg, .cs-btn {
+  border-radius: var(--radius-button);
+}
+
+:is([data-slot="button-group"], [data-slot="toggle-group"]:not([data-spacing]:not([data-spacing="0"]))) > :is([data-slot="button"], [data-slot="toggle"], [data-slot="toggle-group-item"], button, a):not(:first-child):not(:last-child) { border-radius: 0; }
+:is([data-slot="button-group"], [data-slot="toggle-group"]:not([data-spacing]:not([data-spacing="0"]))):not([data-orientation="vertical"]) > :is([data-slot="button"], [data-slot="toggle"], [data-slot="toggle-group-item"], button, a):first-child:not(:last-child) { border-radius: var(--radius-button) 0 0 var(--radius-button); }
+:is([data-slot="button-group"], [data-slot="toggle-group"]:not([data-spacing]:not([data-spacing="0"]))):not([data-orientation="vertical"]) > :is([data-slot="button"], [data-slot="toggle"], [data-slot="toggle-group-item"], button, a):last-child:not(:first-child) { border-radius: 0 var(--radius-button) var(--radius-button) 0; }
+[data-slot="toggle-group"][data-spacing]:not([data-spacing="0"]) > [data-slot="toggle-group-item"] { border-radius: var(--radius-button); }
+
+:is([data-seg], .t-tabs:not([role="tablist"], .theme-switch), [data-slot="toggle-group"][data-spacing="0"]) {
+  align-items: center; gap: 0.125rem; padding: 0.1875rem; border: 0; border-radius: var(--radius-button);
+  background: var(--seg-track); box-shadow: none;
+}
+:is([data-seg], .t-tabs:not([role="tablist"], .theme-switch), [data-slot="toggle-group"][data-spacing="0"]) > :is(button, [data-seg-item], [data-slot="toggle-group-item"]) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem; height: var(--control-sm); min-width: 0; padding: 0 0.75rem;
+  border: 0; border-radius: var(--radius-button) !important; background: none; box-shadow: none; cursor: pointer; white-space: nowrap;
+  color: var(--pf-t--global--text--color--subtle); font-size: 0.875rem; line-height: 1.25rem; font-weight: 500;
+  transition: color var(--motion-fast, 150ms) var(--motion-ease, ease), background-color var(--motion-fast, 150ms) var(--motion-ease, ease);
+}
+:is([data-seg], .t-tabs:not([role="tablist"], .theme-switch), [data-slot="toggle-group"][data-spacing="0"]) > :is(button, [data-seg-item], [data-slot="toggle-group-item"]):hover { color: var(--pf-t--global--text--color--regular); background: none; }
+:is([data-seg], .t-tabs:not([role="tablist"], .theme-switch), [data-slot="toggle-group"][data-spacing="0"]) > :is([aria-pressed="true"], [aria-checked="true"], [aria-current="true"], [data-state="on"]) {
+  color: var(--pf-t--global--text--color--regular); background: var(--seg-thumb); box-shadow: var(--seg-shadow);
+}
+[data-seg] > [data-seg-item] > svg { width: 1rem; height: 1rem; }
+:is([data-seg], .t-tabs:not([role="tablist"], .theme-switch)) > .t-tabs-pill { border: 0; border-radius: var(--radius-button); background: var(--seg-thumb); box-shadow: var(--seg-shadow); }
+.theme-switch.theme-switch > :is(.theme-switch-item[aria-checked="true"], .t-tabs-pill) { background: var(--seg-thumb); box-shadow: var(--seg-shadow); }
+
+[data-slot="button"]:is([data-size="xs"].h-6, [data-size="sm"].h-7) { height: var(--control-sm); padding-inline: 0.75rem; }
+[data-slot="button"][data-size="default"].h-8 { height: var(--control); padding-inline: 0.875rem; }
+[data-slot="button"][data-size="lg"].h-9 { height: var(--control-lg); padding-inline: 1.125rem; }
+[data-slot="button"][data-size="icon-xs"].size-6, [data-slot="button"][data-size="icon-sm"].size-7 { width: var(--control-sm); height: var(--control-sm); }
+[data-slot="button"][data-size="icon-lg"].size-9 { width: var(--control-lg); height: var(--control-lg); }
+[data-slot="button"][data-size="xs"].h-6 { font-size: 0.75rem; }
+
+[data-slot="button"][data-variant="link"] { padding-inline: 0.25rem; }
+
+:where(
+  a, button, summary, select, [role="button"], [role="link"], [role="tab"], [role="radio"], [role="checkbox"], [role="switch"],
+  [tabindex="0"], [data-slot="input"], [data-slot="textarea"], [data-slot="select-trigger"]
+):where(:not([role="menuitem"], [role="menuitemradio"], [role="menuitemcheckbox"], [role="option"], [cmdk-item], [data-slot="input-group-control"])):focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+:where([data-slot="input-group"]):has([data-slot="input-group-control"]:focus-visible) { outline: var(--focus-ring); outline-offset: var(--focus-ring-offset); }
+
+:where(tr, [role="row"], [role="tab"][class*="border-b"], .focus-visible\:ring-inset, .focus-visible\:-outline-offset-2):focus-visible { outline-offset: calc(-1 * var(--focus-ring-width)); }
+
+[data-slot="button"]:not([data-variant="outline"], [data-variant="destructive"]):focus-visible { border-color: transparent; }
+[data-slot="button"][data-variant="outline"]:focus-visible { border-color: var(--border); }
+
+.hover-row { transition: background-color var(--hover-dur, 150ms) var(--hover-ease, ease); }
+.hover-row:hover { background-color: var(--hover-row); }
+@media (prefers-reduced-motion: reduce) { .hover-row { transition: none; } }
+
+:scope .cs .cs-row, :scope [data-float-soft] .cs[data-variant="float"] .cs-row { height: var(--nav-row-h); font-size: 0.875rem; border-radius: var(--corner-item, 0.75rem); }
+:scope .cs .cs-pill:is(a, button) { height: var(--nav-row-h); font-size: 0.875rem; }
+:scope:not([data-glass]) .cs:not([data-glide]) .cs-row[aria-current] {
+  background: var(--nav-here-bg); box-shadow: inset 0 0 0 1px var(--nav-here-line); color: var(--nav-here-text);
+}
+:scope:not([data-glass]) .cs:not([data-glide]) :is(.cs-row[aria-current], .cs-group[data-active] > .cs-row) > svg:first-child { color: var(--nav-here-icon); }
+:scope:not([data-glass]) .cs:not([data-glide]) .cs-row[aria-current] .cs-count { color: inherit; }
+:scope:not([data-glass]) .cs:not([data-glide]) .cs-pill[aria-current]:is(a, button) { background: var(--nav-here-bg); box-shadow: inset 0 0 0 1px var(--nav-here-line); color: var(--nav-here-text); }
+:scope:not([data-glass]) .cs:not([data-glide]) .cs-pill[aria-current]:is(a, button) > svg { color: var(--nav-here-icon); }
+
+:where(.hit-24, .sn-cap-link, [data-slot="checkbox"], button[role="checkbox"], .cc-sort, button.text-link) { position: relative; }
+:is(.hit-24, .sn-cap-link, [data-slot="checkbox"], button[role="checkbox"], .cc-sort, button.text-link)::after {
+  content: ""; position: absolute; top: 50%; left: 50%; width: max(100%, var(--hit-min)); height: max(100%, var(--hit-min)); transform: translate(-50%, -50%);
+}
+
+.plan-fix.plan-fix {
+  border-color: transparent;
+  background-color: var(--pf-t--global--color--brand--default);
+  color: var(--pf-t--global--text--color--on-brand--default);
+}
+.plan-fix.plan-fix:is(:hover, :active):not(:disabled) { background-color: var(--pf-t--global--color--brand--hover); color: var(--pf-t--global--text--color--on-brand--default); }
+.plan-fix.plan-fix svg { color: inherit; }
+
+:is(li, tr, [role="row"]) .plan-fix.plan-fix {
+  border-color: var(--pf-t--global--border--color--default);
+  background-color: var(--pf-t--global--background--color--primary--default);
+  color: var(--pf-t--global--text--color--regular);
+}
+:is(li, tr, [role="row"]) .plan-fix.plan-fix:is(:hover, :active):not(:disabled) { background-color: var(--pf-t--global--background--color--primary--hover); color: var(--pf-t--global--text--color--regular); }
+:is(li, tr, [role="row"]) .plan-fix.plan-fix svg { color: var(--pf-t--global--text--color--status--info--default); }
+:scope:is(.dark, [data-theme="dark"]) :is(li, tr, [role="row"]) .plan-fix.plan-fix svg { color: var(--pf-t--global--text--color--status--info--default); }
+
+:scope .cs .cs-label, :scope [data-float-soft] .cs[data-variant="float"] .cs-label, :scope [data-float-soft-sidebar] .cs[data-variant="float"] .cs-label { font-size: 0.75rem; }
+:scope [data-float-soft] .cs[data-variant="float"] .cs-count { font-size: 0.75rem; }
+:scope .cs[data-under] .cs-head .cs-bold { font-size: 0.875rem; }
+:scope :is(.fr-pname strong, .fr-pbar[data-condensed] .fr-pname strong) { font-size: 1rem; }
+
+}

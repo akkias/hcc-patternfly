@@ -1,0 +1,4 @@
+.page { width: 100%; overflow: hidden; border: 1px solid var(--pf-t--global--border--color--default); border-radius: var(--corner-float); }
+.body { display: grid; align-content: center; justify-items: start; gap: 0.5rem; height: 4.5rem; padding: 0 1rem;
+  & i { height: 0.5rem; width: 16rem; max-width: 60%; border-radius: 999px; background: var(--pf-t--global--background--color--secondary--default); }
+  & i + i { width: 10rem; } }
